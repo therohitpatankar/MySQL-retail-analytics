@@ -1,0 +1,1501 @@
+customer_id,customer_name,email,gender,city,state,signup_date,customer_segment
+1,Customer 0001,customer0001@example.com,F,Hyderabad,Telangana,2023-08-11,Platinum
+2,Customer 0002,customer0002@example.com,Prefer not to say,Kochi,Kerala,2025-05-27,Gold
+3,Customer 0003,customer0003@example.com,M,Ahmedabad,Gujarat,2024-06-23,Silver
+4,Customer 0004,customer0004@example.com,Prefer not to say,Jaipur,Rajasthan,2024-08-27,Silver
+5,Customer 0005,customer0005@example.com,Prefer not to say,Pune,Maharashtra,2023-08-05,Gold
+6,Customer 0006,customer0006@example.com,Prefer not to say,Pune,Maharashtra,2023-04-27,Gold
+7,Customer 0007,customer0007@example.com,F,Delhi,Delhi,2023-02-12,Standard
+8,Customer 0008,customer0008@example.com,M,Mumbai,Maharashtra,2023-05-17,Standard
+9,Customer 0009,customer0009@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-04-28,Silver
+10,Customer 0010,customer0010@example.com,M,Kolkata,West Bengal,2024-10-09,Silver
+11,Customer 0011,customer0011@example.com,Prefer not to say,Bengaluru,Karnataka,2025-09-05,Standard
+12,Customer 0012,customer0012@example.com,F,Pune,Maharashtra,2024-05-20,Silver
+13,Customer 0013,customer0013@example.com,F,Jaipur,Rajasthan,2024-08-09,Silver
+14,Customer 0014,customer0014@example.com,F,Pune,Maharashtra,2024-07-23,Platinum
+15,Customer 0015,customer0015@example.com,Prefer not to say,Jaipur,Rajasthan,2025-02-18,Gold
+16,Customer 0016,customer0016@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-06-08,Platinum
+17,Customer 0017,customer0017@example.com,F,Jaipur,Rajasthan,2024-07-02,Platinum
+18,Customer 0018,customer0018@example.com,F,Ahmedabad,Gujarat,2023-06-15,Gold
+19,Customer 0019,customer0019@example.com,Prefer not to say,Jaipur,Rajasthan,2024-09-19,Silver
+20,Customer 0020,customer0020@example.com,F,Hyderabad,Telangana,2024-06-19,Gold
+21,Customer 0021,customer0021@example.com,M,Delhi,Delhi,2023-07-11,Gold
+22,Customer 0022,customer0022@example.com,F,Jaipur,Rajasthan,2022-06-15,Silver
+23,Customer 0023,customer0023@example.com,Prefer not to say,Delhi,Delhi,2024-02-24,Silver
+24,Customer 0024,customer0024@example.com,M,Delhi,Delhi,2022-05-12,Platinum
+25,Customer 0025,customer0025@example.com,M,Chennai,Tamil Nadu,2025-01-16,Platinum
+26,Customer 0026,customer0026@example.com,M,Mumbai,Maharashtra,2023-02-28,Platinum
+27,Customer 0027,customer0027@example.com,F,Kochi,Kerala,2025-11-25,Platinum
+28,Customer 0028,customer0028@example.com,M,Ahmedabad,Gujarat,2022-01-13,Gold
+29,Customer 0029,customer0029@example.com,Prefer not to say,Kolkata,West Bengal,2024-05-08,Silver
+30,Customer 0030,customer0030@example.com,M,Ahmedabad,Gujarat,2023-03-26,Platinum
+31,Customer 0031,customer0031@example.com,M,Ahmedabad,Gujarat,2022-03-01,Gold
+32,Customer 0032,customer0032@example.com,M,Kolkata,West Bengal,2022-12-05,Silver
+33,Customer 0033,customer0033@example.com,F,Kochi,Kerala,2024-12-29,Platinum
+34,Customer 0034,customer0034@example.com,Prefer not to say,Kochi,Kerala,2025-03-01,Standard
+35,Customer 0035,customer0035@example.com,M,Pune,Maharashtra,2025-08-09,Silver
+36,Customer 0036,customer0036@example.com,F,Ahmedabad,Gujarat,2023-01-08,Gold
+37,Customer 0037,customer0037@example.com,F,Kolkata,West Bengal,2023-11-02,Platinum
+38,Customer 0038,customer0038@example.com,M,Chennai,Tamil Nadu,2023-11-23,Gold
+39,Customer 0039,customer0039@example.com,F,Kolkata,West Bengal,2023-06-01,Platinum
+40,Customer 0040,customer0040@example.com,F,Mumbai,Maharashtra,2025-01-09,Gold
+41,Customer 0041,customer0041@example.com,F,Delhi,Delhi,2025-08-24,Standard
+42,Customer 0042,customer0042@example.com,F,Mumbai,Maharashtra,2023-05-22,Standard
+43,Customer 0043,customer0043@example.com,F,Kochi,Kerala,2022-11-09,Silver
+44,Customer 0044,customer0044@example.com,F,Ahmedabad,Gujarat,2025-10-03,Silver
+45,Customer 0045,customer0045@example.com,M,Ahmedabad,Gujarat,2025-12-03,Gold
+46,Customer 0046,customer0046@example.com,Prefer not to say,Bengaluru,Karnataka,2025-05-25,Standard
+47,Customer 0047,customer0047@example.com,F,Bengaluru,Karnataka,2023-09-30,Standard
+48,Customer 0048,customer0048@example.com,Prefer not to say,Hyderabad,Telangana,2025-03-25,Platinum
+49,Customer 0049,customer0049@example.com,F,Kolkata,West Bengal,2023-02-11,Silver
+50,Customer 0050,customer0050@example.com,M,Pune,Maharashtra,2025-11-28,Standard
+51,Customer 0051,customer0051@example.com,M,Kochi,Kerala,2022-03-26,Platinum
+52,Customer 0052,customer0052@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-05-22,Gold
+53,Customer 0053,customer0053@example.com,M,Mumbai,Maharashtra,2024-05-10,Standard
+54,Customer 0054,customer0054@example.com,Prefer not to say,Kolkata,West Bengal,2024-01-12,Platinum
+55,Customer 0055,customer0055@example.com,F,Bengaluru,Karnataka,2024-06-10,Gold
+56,Customer 0056,customer0056@example.com,M,Kochi,Kerala,2025-01-07,Platinum
+57,Customer 0057,customer0057@example.com,M,Kolkata,West Bengal,2025-04-28,Gold
+58,Customer 0058,customer0058@example.com,M,Delhi,Delhi,2022-06-27,Platinum
+59,Customer 0059,customer0059@example.com,Prefer not to say,Delhi,Delhi,2024-08-09,Platinum
+60,Customer 0060,customer0060@example.com,M,Chennai,Tamil Nadu,2022-02-28,Gold
+61,Customer 0061,customer0061@example.com,F,Bengaluru,Karnataka,2024-09-25,Gold
+62,Customer 0062,customer0062@example.com,M,Hyderabad,Telangana,2023-11-29,Gold
+63,Customer 0063,customer0063@example.com,Prefer not to say,Jaipur,Rajasthan,2022-01-21,Silver
+64,Customer 0064,customer0064@example.com,Prefer not to say,Pune,Maharashtra,2023-05-10,Platinum
+65,Customer 0065,customer0065@example.com,F,Ahmedabad,Gujarat,2025-02-11,Platinum
+66,Customer 0066,customer0066@example.com,F,Ahmedabad,Gujarat,2024-07-06,Standard
+67,Customer 0067,customer0067@example.com,M,Hyderabad,Telangana,2023-03-30,Silver
+68,Customer 0068,customer0068@example.com,Prefer not to say,Hyderabad,Telangana,2025-09-21,Gold
+69,Customer 0069,customer0069@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-02-07,Gold
+70,Customer 0070,customer0070@example.com,M,Kolkata,West Bengal,2025-02-01,Gold
+71,Customer 0071,customer0071@example.com,M,Ahmedabad,Gujarat,2023-07-09,Gold
+72,Customer 0072,customer0072@example.com,Prefer not to say,Delhi,Delhi,2022-09-05,Silver
+73,Customer 0073,customer0073@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-09-02,Silver
+74,Customer 0074,customer0074@example.com,Prefer not to say,Delhi,Delhi,2023-03-20,Platinum
+75,Customer 0075,customer0075@example.com,Prefer not to say,Hyderabad,Telangana,2025-04-22,Gold
+76,Customer 0076,customer0076@example.com,M,Pune,Maharashtra,2023-02-02,Silver
+77,Customer 0077,customer0077@example.com,M,Chennai,Tamil Nadu,2023-01-03,Standard
+78,Customer 0078,customer0078@example.com,M,Jaipur,Rajasthan,2022-09-17,Standard
+79,Customer 0079,customer0079@example.com,M,Mumbai,Maharashtra,2025-02-07,Silver
+80,Customer 0080,customer0080@example.com,F,Ahmedabad,Gujarat,2022-07-30,Gold
+81,Customer 0081,customer0081@example.com,M,Ahmedabad,Gujarat,2024-09-07,Gold
+82,Customer 0082,customer0082@example.com,M,Bengaluru,Karnataka,2022-04-16,Platinum
+83,Customer 0083,customer0083@example.com,M,Pune,Maharashtra,2022-05-14,Platinum
+84,Customer 0084,customer0084@example.com,Prefer not to say,Pune,Maharashtra,2025-03-27,Standard
+85,Customer 0085,customer0085@example.com,Prefer not to say,Bengaluru,Karnataka,2022-11-02,Gold
+86,Customer 0086,customer0086@example.com,F,Pune,Maharashtra,2023-05-24,Platinum
+87,Customer 0087,customer0087@example.com,Prefer not to say,Kochi,Kerala,2025-05-05,Silver
+88,Customer 0088,customer0088@example.com,M,Jaipur,Rajasthan,2024-02-19,Platinum
+89,Customer 0089,customer0089@example.com,M,Hyderabad,Telangana,2025-04-20,Gold
+90,Customer 0090,customer0090@example.com,F,Kochi,Kerala,2025-06-25,Standard
+91,Customer 0091,customer0091@example.com,F,Delhi,Delhi,2025-07-05,Gold
+92,Customer 0092,customer0092@example.com,F,Pune,Maharashtra,2022-11-18,Silver
+93,Customer 0093,customer0093@example.com,F,Jaipur,Rajasthan,2022-06-03,Standard
+94,Customer 0094,customer0094@example.com,Prefer not to say,Kolkata,West Bengal,2024-07-11,Platinum
+95,Customer 0095,customer0095@example.com,F,Hyderabad,Telangana,2022-03-08,Gold
+96,Customer 0096,customer0096@example.com,M,Hyderabad,Telangana,2025-12-10,Standard
+97,Customer 0097,customer0097@example.com,Prefer not to say,Delhi,Delhi,2023-06-26,Silver
+98,Customer 0098,customer0098@example.com,Prefer not to say,Kolkata,West Bengal,2022-08-24,Silver
+99,Customer 0099,customer0099@example.com,F,Bengaluru,Karnataka,2023-06-29,Standard
+100,Customer 0100,customer0100@example.com,M,Mumbai,Maharashtra,2022-12-06,Gold
+101,Customer 0101,customer0101@example.com,M,Ahmedabad,Gujarat,2022-09-12,Gold
+102,Customer 0102,customer0102@example.com,Prefer not to say,Kolkata,West Bengal,2023-07-12,Platinum
+103,Customer 0103,customer0103@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-06-14,Standard
+104,Customer 0104,customer0104@example.com,Prefer not to say,Kolkata,West Bengal,2023-10-23,Gold
+105,Customer 0105,customer0105@example.com,F,Mumbai,Maharashtra,2022-07-07,Standard
+106,Customer 0106,customer0106@example.com,F,Hyderabad,Telangana,2025-03-26,Silver
+107,Customer 0107,customer0107@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-11-28,Platinum
+108,Customer 0108,customer0108@example.com,Prefer not to say,Hyderabad,Telangana,2023-01-07,Platinum
+109,Customer 0109,customer0109@example.com,M,Ahmedabad,Gujarat,2022-07-06,Gold
+110,Customer 0110,customer0110@example.com,M,Kolkata,West Bengal,2023-11-14,Standard
+111,Customer 0111,customer0111@example.com,M,Bengaluru,Karnataka,2023-11-07,Platinum
+112,Customer 0112,customer0112@example.com,M,Hyderabad,Telangana,2025-09-18,Standard
+113,Customer 0113,customer0113@example.com,M,Ahmedabad,Gujarat,2022-06-30,Gold
+114,Customer 0114,customer0114@example.com,M,Chennai,Tamil Nadu,2022-08-26,Standard
+115,Customer 0115,customer0115@example.com,M,Jaipur,Rajasthan,2024-08-04,Standard
+116,Customer 0116,customer0116@example.com,M,Delhi,Delhi,2024-11-27,Platinum
+117,Customer 0117,customer0117@example.com,F,Ahmedabad,Gujarat,2022-04-16,Gold
+118,Customer 0118,customer0118@example.com,M,Jaipur,Rajasthan,2022-09-26,Platinum
+119,Customer 0119,customer0119@example.com,F,Ahmedabad,Gujarat,2022-09-06,Silver
+120,Customer 0120,customer0120@example.com,Prefer not to say,Bengaluru,Karnataka,2023-09-29,Standard
+121,Customer 0121,customer0121@example.com,F,Jaipur,Rajasthan,2024-04-15,Silver
+122,Customer 0122,customer0122@example.com,F,Pune,Maharashtra,2024-08-03,Silver
+123,Customer 0123,customer0123@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-08-21,Gold
+124,Customer 0124,customer0124@example.com,M,Kolkata,West Bengal,2024-09-15,Silver
+125,Customer 0125,customer0125@example.com,F,Ahmedabad,Gujarat,2025-02-02,Platinum
+126,Customer 0126,customer0126@example.com,Prefer not to say,Delhi,Delhi,2025-05-12,Silver
+127,Customer 0127,customer0127@example.com,M,Pune,Maharashtra,2023-07-20,Gold
+128,Customer 0128,customer0128@example.com,F,Jaipur,Rajasthan,2023-07-02,Gold
+129,Customer 0129,customer0129@example.com,Prefer not to say,Hyderabad,Telangana,2025-04-17,Platinum
+130,Customer 0130,customer0130@example.com,Prefer not to say,Bengaluru,Karnataka,2024-07-03,Platinum
+131,Customer 0131,customer0131@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-11-12,Platinum
+132,Customer 0132,customer0132@example.com,F,Ahmedabad,Gujarat,2023-10-22,Silver
+133,Customer 0133,customer0133@example.com,F,Kochi,Kerala,2024-02-24,Platinum
+134,Customer 0134,customer0134@example.com,Prefer not to say,Mumbai,Maharashtra,2023-10-14,Platinum
+135,Customer 0135,customer0135@example.com,Prefer not to say,Kolkata,West Bengal,2024-03-01,Silver
+136,Customer 0136,customer0136@example.com,F,Ahmedabad,Gujarat,2022-03-17,Gold
+137,Customer 0137,customer0137@example.com,F,Pune,Maharashtra,2024-06-20,Platinum
+138,Customer 0138,customer0138@example.com,M,Mumbai,Maharashtra,2022-10-23,Silver
+139,Customer 0139,customer0139@example.com,M,Pune,Maharashtra,2024-08-19,Gold
+140,Customer 0140,customer0140@example.com,M,Kochi,Kerala,2025-11-19,Standard
+141,Customer 0141,customer0141@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-10-13,Platinum
+142,Customer 0142,customer0142@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-07-07,Platinum
+143,Customer 0143,customer0143@example.com,Prefer not to say,Jaipur,Rajasthan,2022-03-15,Standard
+144,Customer 0144,customer0144@example.com,Prefer not to say,Delhi,Delhi,2025-07-16,Gold
+145,Customer 0145,customer0145@example.com,M,Delhi,Delhi,2022-07-05,Standard
+146,Customer 0146,customer0146@example.com,F,Pune,Maharashtra,2024-06-27,Gold
+147,Customer 0147,customer0147@example.com,M,Mumbai,Maharashtra,2022-04-05,Standard
+148,Customer 0148,customer0148@example.com,M,Hyderabad,Telangana,2024-01-05,Platinum
+149,Customer 0149,customer0149@example.com,Prefer not to say,Bengaluru,Karnataka,2023-05-16,Platinum
+150,Customer 0150,customer0150@example.com,F,Kochi,Kerala,2025-10-28,Silver
+151,Customer 0151,customer0151@example.com,Prefer not to say,Bengaluru,Karnataka,2022-06-11,Platinum
+152,Customer 0152,customer0152@example.com,F,Kochi,Kerala,2025-10-31,Platinum
+153,Customer 0153,customer0153@example.com,F,Kochi,Kerala,2022-10-21,Platinum
+154,Customer 0154,customer0154@example.com,M,Hyderabad,Telangana,2024-07-30,Standard
+155,Customer 0155,customer0155@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-08-13,Silver
+156,Customer 0156,customer0156@example.com,M,Pune,Maharashtra,2024-06-23,Gold
+157,Customer 0157,customer0157@example.com,M,Kolkata,West Bengal,2025-11-14,Platinum
+158,Customer 0158,customer0158@example.com,M,Hyderabad,Telangana,2023-02-12,Platinum
+159,Customer 0159,customer0159@example.com,M,Pune,Maharashtra,2023-05-01,Gold
+160,Customer 0160,customer0160@example.com,Prefer not to say,Kochi,Kerala,2023-08-29,Gold
+161,Customer 0161,customer0161@example.com,M,Mumbai,Maharashtra,2025-09-10,Gold
+162,Customer 0162,customer0162@example.com,Prefer not to say,Mumbai,Maharashtra,2025-03-05,Standard
+163,Customer 0163,customer0163@example.com,M,Kochi,Kerala,2024-10-14,Silver
+164,Customer 0164,customer0164@example.com,F,Kochi,Kerala,2023-12-23,Silver
+165,Customer 0165,customer0165@example.com,Prefer not to say,Kochi,Kerala,2023-05-29,Silver
+166,Customer 0166,customer0166@example.com,Prefer not to say,Pune,Maharashtra,2025-07-09,Standard
+167,Customer 0167,customer0167@example.com,F,Hyderabad,Telangana,2024-06-21,Gold
+168,Customer 0168,customer0168@example.com,M,Bengaluru,Karnataka,2022-07-04,Gold
+169,Customer 0169,customer0169@example.com,F,Kolkata,West Bengal,2022-12-26,Silver
+170,Customer 0170,customer0170@example.com,Prefer not to say,Jaipur,Rajasthan,2024-01-20,Gold
+171,Customer 0171,customer0171@example.com,M,Bengaluru,Karnataka,2023-06-11,Gold
+172,Customer 0172,customer0172@example.com,M,Chennai,Tamil Nadu,2022-08-24,Standard
+173,Customer 0173,customer0173@example.com,Prefer not to say,Bengaluru,Karnataka,2023-04-08,Platinum
+174,Customer 0174,customer0174@example.com,F,Jaipur,Rajasthan,2024-01-20,Platinum
+175,Customer 0175,customer0175@example.com,Prefer not to say,Mumbai,Maharashtra,2023-06-26,Standard
+176,Customer 0176,customer0176@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-01-25,Gold
+177,Customer 0177,customer0177@example.com,Prefer not to say,Kochi,Kerala,2024-02-20,Gold
+178,Customer 0178,customer0178@example.com,F,Pune,Maharashtra,2025-10-14,Platinum
+179,Customer 0179,customer0179@example.com,Prefer not to say,Mumbai,Maharashtra,2025-06-22,Gold
+180,Customer 0180,customer0180@example.com,Prefer not to say,Kochi,Kerala,2023-03-30,Standard
+181,Customer 0181,customer0181@example.com,M,Ahmedabad,Gujarat,2025-12-06,Platinum
+182,Customer 0182,customer0182@example.com,F,Pune,Maharashtra,2022-10-14,Standard
+183,Customer 0183,customer0183@example.com,F,Hyderabad,Telangana,2024-10-05,Standard
+184,Customer 0184,customer0184@example.com,F,Delhi,Delhi,2025-01-05,Platinum
+185,Customer 0185,customer0185@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-01-30,Platinum
+186,Customer 0186,customer0186@example.com,M,Kochi,Kerala,2022-11-13,Standard
+187,Customer 0187,customer0187@example.com,M,Ahmedabad,Gujarat,2025-06-14,Gold
+188,Customer 0188,customer0188@example.com,M,Mumbai,Maharashtra,2025-11-14,Silver
+189,Customer 0189,customer0189@example.com,F,Ahmedabad,Gujarat,2024-06-29,Gold
+190,Customer 0190,customer0190@example.com,M,Pune,Maharashtra,2025-11-05,Gold
+191,Customer 0191,customer0191@example.com,M,Mumbai,Maharashtra,2024-03-26,Silver
+192,Customer 0192,customer0192@example.com,F,Pune,Maharashtra,2024-07-20,Silver
+193,Customer 0193,customer0193@example.com,F,Kochi,Kerala,2022-02-13,Gold
+194,Customer 0194,customer0194@example.com,Prefer not to say,Delhi,Delhi,2022-09-15,Silver
+195,Customer 0195,customer0195@example.com,F,Pune,Maharashtra,2025-02-09,Silver
+196,Customer 0196,customer0196@example.com,F,Delhi,Delhi,2023-11-04,Standard
+197,Customer 0197,customer0197@example.com,F,Hyderabad,Telangana,2022-10-24,Gold
+198,Customer 0198,customer0198@example.com,Prefer not to say,Bengaluru,Karnataka,2022-08-14,Standard
+199,Customer 0199,customer0199@example.com,M,Bengaluru,Karnataka,2022-01-31,Silver
+200,Customer 0200,customer0200@example.com,F,Kochi,Kerala,2023-10-26,Silver
+201,Customer 0201,customer0201@example.com,F,Hyderabad,Telangana,2022-04-18,Platinum
+202,Customer 0202,customer0202@example.com,Prefer not to say,Jaipur,Rajasthan,2022-08-21,Standard
+203,Customer 0203,customer0203@example.com,M,Ahmedabad,Gujarat,2024-07-07,Standard
+204,Customer 0204,customer0204@example.com,F,Ahmedabad,Gujarat,2024-10-28,Standard
+205,Customer 0205,customer0205@example.com,M,Jaipur,Rajasthan,2023-09-10,Standard
+206,Customer 0206,customer0206@example.com,M,Mumbai,Maharashtra,2024-09-07,Platinum
+207,Customer 0207,customer0207@example.com,Prefer not to say,Pune,Maharashtra,2024-10-01,Platinum
+208,Customer 0208,customer0208@example.com,M,Pune,Maharashtra,2022-06-15,Silver
+209,Customer 0209,customer0209@example.com,M,Pune,Maharashtra,2022-09-16,Gold
+210,Customer 0210,customer0210@example.com,Prefer not to say,Kolkata,West Bengal,2025-05-08,Gold
+211,Customer 0211,customer0211@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-11-01,Platinum
+212,Customer 0212,customer0212@example.com,F,Pune,Maharashtra,2025-12-08,Silver
+213,Customer 0213,customer0213@example.com,F,Kolkata,West Bengal,2024-07-13,Platinum
+214,Customer 0214,customer0214@example.com,M,Chennai,Tamil Nadu,2024-07-17,Platinum
+215,Customer 0215,customer0215@example.com,M,Pune,Maharashtra,2023-10-03,Gold
+216,Customer 0216,customer0216@example.com,F,Hyderabad,Telangana,2024-02-06,Platinum
+217,Customer 0217,customer0217@example.com,F,Pune,Maharashtra,2022-07-06,Standard
+218,Customer 0218,customer0218@example.com,Prefer not to say,Kolkata,West Bengal,2022-07-17,Gold
+219,Customer 0219,customer0219@example.com,F,Bengaluru,Karnataka,2025-02-13,Gold
+220,Customer 0220,customer0220@example.com,M,Pune,Maharashtra,2024-04-21,Platinum
+221,Customer 0221,customer0221@example.com,Prefer not to say,Mumbai,Maharashtra,2023-08-13,Gold
+222,Customer 0222,customer0222@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-08-01,Silver
+223,Customer 0223,customer0223@example.com,M,Bengaluru,Karnataka,2025-09-06,Silver
+224,Customer 0224,customer0224@example.com,Prefer not to say,Pune,Maharashtra,2023-12-19,Gold
+225,Customer 0225,customer0225@example.com,Prefer not to say,Pune,Maharashtra,2023-07-25,Silver
+226,Customer 0226,customer0226@example.com,Prefer not to say,Kolkata,West Bengal,2025-02-22,Standard
+227,Customer 0227,customer0227@example.com,Prefer not to say,Kochi,Kerala,2025-09-09,Gold
+228,Customer 0228,customer0228@example.com,M,Mumbai,Maharashtra,2023-01-05,Gold
+229,Customer 0229,customer0229@example.com,F,Chennai,Tamil Nadu,2023-12-20,Silver
+230,Customer 0230,customer0230@example.com,Prefer not to say,Bengaluru,Karnataka,2025-03-05,Platinum
+231,Customer 0231,customer0231@example.com,Prefer not to say,Pune,Maharashtra,2022-10-18,Standard
+232,Customer 0232,customer0232@example.com,F,Pune,Maharashtra,2024-12-22,Platinum
+233,Customer 0233,customer0233@example.com,M,Kolkata,West Bengal,2024-07-18,Silver
+234,Customer 0234,customer0234@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-10-01,Gold
+235,Customer 0235,customer0235@example.com,F,Kochi,Kerala,2025-05-06,Standard
+236,Customer 0236,customer0236@example.com,Prefer not to say,Bengaluru,Karnataka,2022-11-19,Standard
+237,Customer 0237,customer0237@example.com,M,Pune,Maharashtra,2023-07-12,Platinum
+238,Customer 0238,customer0238@example.com,M,Ahmedabad,Gujarat,2025-05-28,Platinum
+239,Customer 0239,customer0239@example.com,Prefer not to say,Hyderabad,Telangana,2023-03-18,Standard
+240,Customer 0240,customer0240@example.com,F,Chennai,Tamil Nadu,2024-05-30,Gold
+241,Customer 0241,customer0241@example.com,Prefer not to say,Kochi,Kerala,2024-09-23,Gold
+242,Customer 0242,customer0242@example.com,M,Mumbai,Maharashtra,2023-03-28,Standard
+243,Customer 0243,customer0243@example.com,M,Mumbai,Maharashtra,2023-02-23,Silver
+244,Customer 0244,customer0244@example.com,M,Bengaluru,Karnataka,2023-06-08,Gold
+245,Customer 0245,customer0245@example.com,M,Pune,Maharashtra,2022-01-16,Platinum
+246,Customer 0246,customer0246@example.com,M,Bengaluru,Karnataka,2022-09-22,Silver
+247,Customer 0247,customer0247@example.com,Prefer not to say,Jaipur,Rajasthan,2025-02-18,Gold
+248,Customer 0248,customer0248@example.com,Prefer not to say,Pune,Maharashtra,2024-03-24,Standard
+249,Customer 0249,customer0249@example.com,M,Kolkata,West Bengal,2022-02-08,Standard
+250,Customer 0250,customer0250@example.com,M,Chennai,Tamil Nadu,2025-03-25,Platinum
+251,Customer 0251,customer0251@example.com,F,Kolkata,West Bengal,2023-08-16,Platinum
+252,Customer 0252,customer0252@example.com,F,Mumbai,Maharashtra,2023-10-28,Platinum
+253,Customer 0253,customer0253@example.com,M,Chennai,Tamil Nadu,2022-06-30,Standard
+254,Customer 0254,customer0254@example.com,Prefer not to say,Delhi,Delhi,2024-06-11,Platinum
+255,Customer 0255,customer0255@example.com,M,Jaipur,Rajasthan,2022-06-11,Gold
+256,Customer 0256,customer0256@example.com,M,Chennai,Tamil Nadu,2023-03-30,Silver
+257,Customer 0257,customer0257@example.com,Prefer not to say,Pune,Maharashtra,2024-11-11,Standard
+258,Customer 0258,customer0258@example.com,F,Jaipur,Rajasthan,2024-11-10,Gold
+259,Customer 0259,customer0259@example.com,F,Chennai,Tamil Nadu,2025-08-14,Silver
+260,Customer 0260,customer0260@example.com,M,Pune,Maharashtra,2022-10-27,Silver
+261,Customer 0261,customer0261@example.com,F,Bengaluru,Karnataka,2025-05-18,Standard
+262,Customer 0262,customer0262@example.com,M,Bengaluru,Karnataka,2025-07-10,Platinum
+263,Customer 0263,customer0263@example.com,M,Kochi,Kerala,2025-04-01,Gold
+264,Customer 0264,customer0264@example.com,M,Chennai,Tamil Nadu,2022-11-06,Standard
+265,Customer 0265,customer0265@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-06-24,Gold
+266,Customer 0266,customer0266@example.com,F,Hyderabad,Telangana,2025-04-26,Gold
+267,Customer 0267,customer0267@example.com,M,Jaipur,Rajasthan,2022-06-01,Platinum
+268,Customer 0268,customer0268@example.com,F,Ahmedabad,Gujarat,2022-03-19,Gold
+269,Customer 0269,customer0269@example.com,Prefer not to say,Hyderabad,Telangana,2022-06-07,Standard
+270,Customer 0270,customer0270@example.com,Prefer not to say,Kochi,Kerala,2025-05-01,Platinum
+271,Customer 0271,customer0271@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-04-03,Standard
+272,Customer 0272,customer0272@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-03-16,Silver
+273,Customer 0273,customer0273@example.com,M,Chennai,Tamil Nadu,2025-05-24,Silver
+274,Customer 0274,customer0274@example.com,F,Mumbai,Maharashtra,2024-07-11,Gold
+275,Customer 0275,customer0275@example.com,Prefer not to say,Pune,Maharashtra,2024-10-30,Silver
+276,Customer 0276,customer0276@example.com,Prefer not to say,Mumbai,Maharashtra,2023-05-23,Platinum
+277,Customer 0277,customer0277@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-12-09,Silver
+278,Customer 0278,customer0278@example.com,M,Chennai,Tamil Nadu,2024-02-03,Platinum
+279,Customer 0279,customer0279@example.com,Prefer not to say,Kolkata,West Bengal,2023-11-24,Standard
+280,Customer 0280,customer0280@example.com,M,Chennai,Tamil Nadu,2022-05-15,Standard
+281,Customer 0281,customer0281@example.com,M,Jaipur,Rajasthan,2025-10-21,Gold
+282,Customer 0282,customer0282@example.com,Prefer not to say,Hyderabad,Telangana,2025-09-06,Silver
+283,Customer 0283,customer0283@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-06-16,Silver
+284,Customer 0284,customer0284@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-09-28,Platinum
+285,Customer 0285,customer0285@example.com,Prefer not to say,Bengaluru,Karnataka,2025-05-03,Standard
+286,Customer 0286,customer0286@example.com,M,Hyderabad,Telangana,2025-02-18,Gold
+287,Customer 0287,customer0287@example.com,Prefer not to say,Bengaluru,Karnataka,2025-10-04,Standard
+288,Customer 0288,customer0288@example.com,M,Kolkata,West Bengal,2024-11-07,Standard
+289,Customer 0289,customer0289@example.com,F,Chennai,Tamil Nadu,2023-09-25,Silver
+290,Customer 0290,customer0290@example.com,F,Chennai,Tamil Nadu,2024-09-22,Silver
+291,Customer 0291,customer0291@example.com,F,Bengaluru,Karnataka,2022-11-14,Gold
+292,Customer 0292,customer0292@example.com,Prefer not to say,Pune,Maharashtra,2024-11-05,Standard
+293,Customer 0293,customer0293@example.com,F,Chennai,Tamil Nadu,2025-06-19,Platinum
+294,Customer 0294,customer0294@example.com,F,Bengaluru,Karnataka,2022-11-29,Silver
+295,Customer 0295,customer0295@example.com,M,Ahmedabad,Gujarat,2022-03-31,Gold
+296,Customer 0296,customer0296@example.com,Prefer not to say,Delhi,Delhi,2024-06-28,Gold
+297,Customer 0297,customer0297@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-04-25,Silver
+298,Customer 0298,customer0298@example.com,F,Hyderabad,Telangana,2024-08-18,Gold
+299,Customer 0299,customer0299@example.com,M,Kochi,Kerala,2024-06-21,Gold
+300,Customer 0300,customer0300@example.com,Prefer not to say,Kolkata,West Bengal,2024-10-26,Platinum
+301,Customer 0301,customer0301@example.com,Prefer not to say,Bengaluru,Karnataka,2023-02-13,Silver
+302,Customer 0302,customer0302@example.com,Prefer not to say,Hyderabad,Telangana,2022-04-17,Platinum
+303,Customer 0303,customer0303@example.com,F,Chennai,Tamil Nadu,2025-02-09,Standard
+304,Customer 0304,customer0304@example.com,F,Hyderabad,Telangana,2022-06-21,Gold
+305,Customer 0305,customer0305@example.com,F,Ahmedabad,Gujarat,2024-11-17,Platinum
+306,Customer 0306,customer0306@example.com,M,Pune,Maharashtra,2023-03-31,Gold
+307,Customer 0307,customer0307@example.com,F,Mumbai,Maharashtra,2024-04-29,Platinum
+308,Customer 0308,customer0308@example.com,F,Jaipur,Rajasthan,2024-02-05,Platinum
+309,Customer 0309,customer0309@example.com,F,Pune,Maharashtra,2024-02-07,Standard
+310,Customer 0310,customer0310@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-07-22,Gold
+311,Customer 0311,customer0311@example.com,F,Bengaluru,Karnataka,2022-10-09,Gold
+312,Customer 0312,customer0312@example.com,F,Ahmedabad,Gujarat,2025-11-26,Platinum
+313,Customer 0313,customer0313@example.com,F,Ahmedabad,Gujarat,2025-06-14,Standard
+314,Customer 0314,customer0314@example.com,F,Mumbai,Maharashtra,2023-06-09,Silver
+315,Customer 0315,customer0315@example.com,Prefer not to say,Jaipur,Rajasthan,2025-05-31,Platinum
+316,Customer 0316,customer0316@example.com,F,Pune,Maharashtra,2023-08-14,Gold
+317,Customer 0317,customer0317@example.com,F,Pune,Maharashtra,2022-04-08,Platinum
+318,Customer 0318,customer0318@example.com,F,Kochi,Kerala,2024-07-25,Standard
+319,Customer 0319,customer0319@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-05-07,Standard
+320,Customer 0320,customer0320@example.com,F,Jaipur,Rajasthan,2025-03-23,Silver
+321,Customer 0321,customer0321@example.com,F,Hyderabad,Telangana,2024-05-29,Gold
+322,Customer 0322,customer0322@example.com,M,Delhi,Delhi,2025-03-14,Silver
+323,Customer 0323,customer0323@example.com,M,Pune,Maharashtra,2024-12-08,Standard
+324,Customer 0324,customer0324@example.com,Prefer not to say,Jaipur,Rajasthan,2025-01-19,Standard
+325,Customer 0325,customer0325@example.com,F,Kolkata,West Bengal,2024-08-20,Platinum
+326,Customer 0326,customer0326@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-06-04,Standard
+327,Customer 0327,customer0327@example.com,M,Chennai,Tamil Nadu,2022-05-19,Silver
+328,Customer 0328,customer0328@example.com,Prefer not to say,Pune,Maharashtra,2025-04-06,Gold
+329,Customer 0329,customer0329@example.com,M,Bengaluru,Karnataka,2022-04-01,Gold
+330,Customer 0330,customer0330@example.com,M,Bengaluru,Karnataka,2025-11-03,Platinum
+331,Customer 0331,customer0331@example.com,F,Bengaluru,Karnataka,2022-10-04,Platinum
+332,Customer 0332,customer0332@example.com,F,Mumbai,Maharashtra,2023-08-24,Standard
+333,Customer 0333,customer0333@example.com,M,Delhi,Delhi,2022-03-27,Gold
+334,Customer 0334,customer0334@example.com,Prefer not to say,Jaipur,Rajasthan,2024-03-26,Platinum
+335,Customer 0335,customer0335@example.com,Prefer not to say,Hyderabad,Telangana,2022-03-16,Silver
+336,Customer 0336,customer0336@example.com,F,Hyderabad,Telangana,2024-01-02,Gold
+337,Customer 0337,customer0337@example.com,M,Hyderabad,Telangana,2022-09-12,Platinum
+338,Customer 0338,customer0338@example.com,M,Kolkata,West Bengal,2024-06-19,Gold
+339,Customer 0339,customer0339@example.com,Prefer not to say,Bengaluru,Karnataka,2024-10-13,Platinum
+340,Customer 0340,customer0340@example.com,M,Chennai,Tamil Nadu,2024-11-29,Standard
+341,Customer 0341,customer0341@example.com,M,Kolkata,West Bengal,2022-06-11,Silver
+342,Customer 0342,customer0342@example.com,M,Jaipur,Rajasthan,2023-08-25,Standard
+343,Customer 0343,customer0343@example.com,Prefer not to say,Pune,Maharashtra,2023-11-03,Gold
+344,Customer 0344,customer0344@example.com,Prefer not to say,Hyderabad,Telangana,2024-07-02,Platinum
+345,Customer 0345,customer0345@example.com,M,Bengaluru,Karnataka,2025-11-13,Gold
+346,Customer 0346,customer0346@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-03-28,Gold
+347,Customer 0347,customer0347@example.com,M,Kochi,Kerala,2024-06-09,Standard
+348,Customer 0348,customer0348@example.com,Prefer not to say,Pune,Maharashtra,2025-10-06,Platinum
+349,Customer 0349,customer0349@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-11-16,Silver
+350,Customer 0350,customer0350@example.com,Prefer not to say,Mumbai,Maharashtra,2022-10-20,Platinum
+351,Customer 0351,customer0351@example.com,F,Mumbai,Maharashtra,2022-09-16,Silver
+352,Customer 0352,customer0352@example.com,M,Chennai,Tamil Nadu,2024-01-12,Standard
+353,Customer 0353,customer0353@example.com,Prefer not to say,Kochi,Kerala,2022-11-11,Platinum
+354,Customer 0354,customer0354@example.com,M,Chennai,Tamil Nadu,2024-02-01,Standard
+355,Customer 0355,customer0355@example.com,Prefer not to say,Kochi,Kerala,2022-10-09,Gold
+356,Customer 0356,customer0356@example.com,Prefer not to say,Kolkata,West Bengal,2023-10-06,Gold
+357,Customer 0357,customer0357@example.com,F,Delhi,Delhi,2022-08-21,Silver
+358,Customer 0358,customer0358@example.com,M,Ahmedabad,Gujarat,2024-11-26,Standard
+359,Customer 0359,customer0359@example.com,Prefer not to say,Hyderabad,Telangana,2023-06-18,Platinum
+360,Customer 0360,customer0360@example.com,M,Delhi,Delhi,2025-06-07,Platinum
+361,Customer 0361,customer0361@example.com,F,Delhi,Delhi,2022-09-09,Standard
+362,Customer 0362,customer0362@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-12-20,Platinum
+363,Customer 0363,customer0363@example.com,M,Pune,Maharashtra,2025-10-28,Gold
+364,Customer 0364,customer0364@example.com,Prefer not to say,Pune,Maharashtra,2025-01-31,Gold
+365,Customer 0365,customer0365@example.com,Prefer not to say,Hyderabad,Telangana,2022-11-19,Silver
+366,Customer 0366,customer0366@example.com,F,Chennai,Tamil Nadu,2024-11-07,Standard
+367,Customer 0367,customer0367@example.com,F,Delhi,Delhi,2022-10-12,Platinum
+368,Customer 0368,customer0368@example.com,Prefer not to say,Mumbai,Maharashtra,2024-01-10,Gold
+369,Customer 0369,customer0369@example.com,F,Ahmedabad,Gujarat,2025-02-03,Standard
+370,Customer 0370,customer0370@example.com,M,Pune,Maharashtra,2023-09-26,Platinum
+371,Customer 0371,customer0371@example.com,M,Jaipur,Rajasthan,2024-04-21,Standard
+372,Customer 0372,customer0372@example.com,Prefer not to say,Bengaluru,Karnataka,2023-10-12,Standard
+373,Customer 0373,customer0373@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-08-12,Gold
+374,Customer 0374,customer0374@example.com,Prefer not to say,Bengaluru,Karnataka,2025-02-03,Silver
+375,Customer 0375,customer0375@example.com,Prefer not to say,Bengaluru,Karnataka,2024-06-05,Standard
+376,Customer 0376,customer0376@example.com,F,Pune,Maharashtra,2024-11-27,Gold
+377,Customer 0377,customer0377@example.com,M,Bengaluru,Karnataka,2022-11-28,Silver
+378,Customer 0378,customer0378@example.com,M,Chennai,Tamil Nadu,2024-11-28,Standard
+379,Customer 0379,customer0379@example.com,Prefer not to say,Hyderabad,Telangana,2023-02-07,Gold
+380,Customer 0380,customer0380@example.com,M,Bengaluru,Karnataka,2025-07-04,Standard
+381,Customer 0381,customer0381@example.com,F,Jaipur,Rajasthan,2025-08-05,Silver
+382,Customer 0382,customer0382@example.com,Prefer not to say,Bengaluru,Karnataka,2025-09-11,Gold
+383,Customer 0383,customer0383@example.com,F,Kochi,Kerala,2022-03-26,Standard
+384,Customer 0384,customer0384@example.com,Prefer not to say,Mumbai,Maharashtra,2025-08-06,Gold
+385,Customer 0385,customer0385@example.com,M,Delhi,Delhi,2025-03-17,Standard
+386,Customer 0386,customer0386@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-07-08,Gold
+387,Customer 0387,customer0387@example.com,F,Hyderabad,Telangana,2024-09-16,Platinum
+388,Customer 0388,customer0388@example.com,F,Hyderabad,Telangana,2024-07-17,Standard
+389,Customer 0389,customer0389@example.com,M,Bengaluru,Karnataka,2024-06-19,Platinum
+390,Customer 0390,customer0390@example.com,M,Ahmedabad,Gujarat,2023-02-22,Silver
+391,Customer 0391,customer0391@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-10-16,Gold
+392,Customer 0392,customer0392@example.com,M,Kolkata,West Bengal,2022-09-25,Standard
+393,Customer 0393,customer0393@example.com,M,Chennai,Tamil Nadu,2023-05-11,Standard
+394,Customer 0394,customer0394@example.com,F,Hyderabad,Telangana,2024-07-09,Silver
+395,Customer 0395,customer0395@example.com,M,Pune,Maharashtra,2022-04-14,Platinum
+396,Customer 0396,customer0396@example.com,F,Kochi,Kerala,2024-05-06,Silver
+397,Customer 0397,customer0397@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-03-29,Gold
+398,Customer 0398,customer0398@example.com,M,Delhi,Delhi,2022-11-23,Platinum
+399,Customer 0399,customer0399@example.com,M,Ahmedabad,Gujarat,2023-09-24,Standard
+400,Customer 0400,customer0400@example.com,Prefer not to say,Pune,Maharashtra,2024-03-16,Platinum
+401,Customer 0401,customer0401@example.com,Prefer not to say,Delhi,Delhi,2023-03-17,Gold
+402,Customer 0402,customer0402@example.com,M,Mumbai,Maharashtra,2022-04-14,Platinum
+403,Customer 0403,customer0403@example.com,Prefer not to say,Kochi,Kerala,2025-09-01,Platinum
+404,Customer 0404,customer0404@example.com,F,Hyderabad,Telangana,2025-01-04,Standard
+405,Customer 0405,customer0405@example.com,M,Kolkata,West Bengal,2022-10-02,Gold
+406,Customer 0406,customer0406@example.com,F,Kolkata,West Bengal,2024-01-20,Platinum
+407,Customer 0407,customer0407@example.com,Prefer not to say,Mumbai,Maharashtra,2025-03-13,Silver
+408,Customer 0408,customer0408@example.com,M,Chennai,Tamil Nadu,2025-02-07,Standard
+409,Customer 0409,customer0409@example.com,M,Kolkata,West Bengal,2024-10-29,Gold
+410,Customer 0410,customer0410@example.com,Prefer not to say,Kochi,Kerala,2025-10-25,Standard
+411,Customer 0411,customer0411@example.com,M,Bengaluru,Karnataka,2022-07-18,Gold
+412,Customer 0412,customer0412@example.com,M,Chennai,Tamil Nadu,2025-02-16,Silver
+413,Customer 0413,customer0413@example.com,Prefer not to say,Delhi,Delhi,2025-05-18,Platinum
+414,Customer 0414,customer0414@example.com,F,Jaipur,Rajasthan,2022-03-24,Standard
+415,Customer 0415,customer0415@example.com,M,Bengaluru,Karnataka,2023-11-14,Platinum
+416,Customer 0416,customer0416@example.com,Prefer not to say,Bengaluru,Karnataka,2025-05-26,Silver
+417,Customer 0417,customer0417@example.com,M,Chennai,Tamil Nadu,2025-06-09,Silver
+418,Customer 0418,customer0418@example.com,Prefer not to say,Kolkata,West Bengal,2025-06-16,Gold
+419,Customer 0419,customer0419@example.com,Prefer not to say,Kochi,Kerala,2023-11-20,Platinum
+420,Customer 0420,customer0420@example.com,M,Kochi,Kerala,2023-09-06,Standard
+421,Customer 0421,customer0421@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-11-10,Standard
+422,Customer 0422,customer0422@example.com,M,Kolkata,West Bengal,2025-04-10,Standard
+423,Customer 0423,customer0423@example.com,M,Kochi,Kerala,2024-08-29,Silver
+424,Customer 0424,customer0424@example.com,M,Mumbai,Maharashtra,2025-04-10,Silver
+425,Customer 0425,customer0425@example.com,Prefer not to say,Jaipur,Rajasthan,2025-07-12,Platinum
+426,Customer 0426,customer0426@example.com,F,Bengaluru,Karnataka,2025-10-26,Standard
+427,Customer 0427,customer0427@example.com,F,Kochi,Kerala,2025-12-05,Silver
+428,Customer 0428,customer0428@example.com,M,Mumbai,Maharashtra,2024-06-22,Platinum
+429,Customer 0429,customer0429@example.com,Prefer not to say,Bengaluru,Karnataka,2024-04-25,Silver
+430,Customer 0430,customer0430@example.com,Prefer not to say,Kolkata,West Bengal,2024-10-24,Platinum
+431,Customer 0431,customer0431@example.com,F,Mumbai,Maharashtra,2025-12-16,Silver
+432,Customer 0432,customer0432@example.com,Prefer not to say,Jaipur,Rajasthan,2023-10-28,Platinum
+433,Customer 0433,customer0433@example.com,M,Jaipur,Rajasthan,2024-02-11,Silver
+434,Customer 0434,customer0434@example.com,M,Ahmedabad,Gujarat,2024-12-27,Gold
+435,Customer 0435,customer0435@example.com,M,Hyderabad,Telangana,2025-06-03,Silver
+436,Customer 0436,customer0436@example.com,Prefer not to say,Delhi,Delhi,2023-07-26,Gold
+437,Customer 0437,customer0437@example.com,M,Delhi,Delhi,2023-09-02,Silver
+438,Customer 0438,customer0438@example.com,M,Ahmedabad,Gujarat,2023-10-12,Gold
+439,Customer 0439,customer0439@example.com,M,Jaipur,Rajasthan,2023-07-15,Standard
+440,Customer 0440,customer0440@example.com,Prefer not to say,Kochi,Kerala,2025-10-17,Platinum
+441,Customer 0441,customer0441@example.com,F,Kolkata,West Bengal,2023-12-08,Gold
+442,Customer 0442,customer0442@example.com,Prefer not to say,Mumbai,Maharashtra,2023-08-13,Standard
+443,Customer 0443,customer0443@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-06-24,Gold
+444,Customer 0444,customer0444@example.com,F,Ahmedabad,Gujarat,2023-03-15,Gold
+445,Customer 0445,customer0445@example.com,M,Jaipur,Rajasthan,2025-11-26,Silver
+446,Customer 0446,customer0446@example.com,Prefer not to say,Pune,Maharashtra,2025-06-14,Silver
+447,Customer 0447,customer0447@example.com,Prefer not to say,Delhi,Delhi,2022-04-14,Silver
+448,Customer 0448,customer0448@example.com,F,Delhi,Delhi,2022-04-18,Platinum
+449,Customer 0449,customer0449@example.com,F,Chennai,Tamil Nadu,2024-08-25,Silver
+450,Customer 0450,customer0450@example.com,F,Mumbai,Maharashtra,2025-02-01,Platinum
+451,Customer 0451,customer0451@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-09-04,Silver
+452,Customer 0452,customer0452@example.com,M,Hyderabad,Telangana,2023-10-20,Standard
+453,Customer 0453,customer0453@example.com,Prefer not to say,Pune,Maharashtra,2025-08-28,Silver
+454,Customer 0454,customer0454@example.com,F,Jaipur,Rajasthan,2022-03-18,Platinum
+455,Customer 0455,customer0455@example.com,M,Bengaluru,Karnataka,2022-03-16,Platinum
+456,Customer 0456,customer0456@example.com,F,Bengaluru,Karnataka,2023-08-16,Standard
+457,Customer 0457,customer0457@example.com,Prefer not to say,Hyderabad,Telangana,2025-03-09,Standard
+458,Customer 0458,customer0458@example.com,M,Chennai,Tamil Nadu,2023-08-06,Platinum
+459,Customer 0459,customer0459@example.com,M,Bengaluru,Karnataka,2024-10-29,Gold
+460,Customer 0460,customer0460@example.com,M,Delhi,Delhi,2022-08-19,Silver
+461,Customer 0461,customer0461@example.com,M,Ahmedabad,Gujarat,2025-08-20,Silver
+462,Customer 0462,customer0462@example.com,M,Mumbai,Maharashtra,2023-11-22,Silver
+463,Customer 0463,customer0463@example.com,Prefer not to say,Bengaluru,Karnataka,2025-06-05,Platinum
+464,Customer 0464,customer0464@example.com,M,Kolkata,West Bengal,2024-11-21,Standard
+465,Customer 0465,customer0465@example.com,F,Kolkata,West Bengal,2025-10-02,Silver
+466,Customer 0466,customer0466@example.com,M,Bengaluru,Karnataka,2024-09-04,Silver
+467,Customer 0467,customer0467@example.com,M,Mumbai,Maharashtra,2023-06-19,Silver
+468,Customer 0468,customer0468@example.com,M,Ahmedabad,Gujarat,2023-07-01,Gold
+469,Customer 0469,customer0469@example.com,F,Kochi,Kerala,2025-03-19,Gold
+470,Customer 0470,customer0470@example.com,F,Chennai,Tamil Nadu,2025-11-19,Standard
+471,Customer 0471,customer0471@example.com,M,Pune,Maharashtra,2024-08-11,Silver
+472,Customer 0472,customer0472@example.com,Prefer not to say,Kolkata,West Bengal,2025-11-06,Gold
+473,Customer 0473,customer0473@example.com,M,Pune,Maharashtra,2025-08-01,Gold
+474,Customer 0474,customer0474@example.com,F,Kochi,Kerala,2023-03-29,Silver
+475,Customer 0475,customer0475@example.com,M,Ahmedabad,Gujarat,2022-11-10,Gold
+476,Customer 0476,customer0476@example.com,Prefer not to say,Kolkata,West Bengal,2025-12-08,Platinum
+477,Customer 0477,customer0477@example.com,F,Jaipur,Rajasthan,2025-09-22,Silver
+478,Customer 0478,customer0478@example.com,Prefer not to say,Kochi,Kerala,2022-06-17,Platinum
+479,Customer 0479,customer0479@example.com,M,Jaipur,Rajasthan,2025-12-12,Standard
+480,Customer 0480,customer0480@example.com,F,Kochi,Kerala,2022-08-18,Silver
+481,Customer 0481,customer0481@example.com,F,Kochi,Kerala,2025-01-04,Silver
+482,Customer 0482,customer0482@example.com,M,Chennai,Tamil Nadu,2024-12-01,Standard
+483,Customer 0483,customer0483@example.com,M,Delhi,Delhi,2025-04-09,Standard
+484,Customer 0484,customer0484@example.com,F,Jaipur,Rajasthan,2024-07-01,Platinum
+485,Customer 0485,customer0485@example.com,M,Bengaluru,Karnataka,2024-11-17,Platinum
+486,Customer 0486,customer0486@example.com,Prefer not to say,Kochi,Kerala,2022-04-29,Platinum
+487,Customer 0487,customer0487@example.com,M,Hyderabad,Telangana,2022-02-14,Gold
+488,Customer 0488,customer0488@example.com,Prefer not to say,Mumbai,Maharashtra,2023-03-23,Standard
+489,Customer 0489,customer0489@example.com,M,Mumbai,Maharashtra,2024-05-17,Standard
+490,Customer 0490,customer0490@example.com,F,Jaipur,Rajasthan,2022-05-04,Platinum
+491,Customer 0491,customer0491@example.com,M,Mumbai,Maharashtra,2023-08-11,Silver
+492,Customer 0492,customer0492@example.com,Prefer not to say,Bengaluru,Karnataka,2025-08-06,Platinum
+493,Customer 0493,customer0493@example.com,M,Chennai,Tamil Nadu,2024-02-23,Platinum
+494,Customer 0494,customer0494@example.com,Prefer not to say,Kolkata,West Bengal,2022-06-14,Silver
+495,Customer 0495,customer0495@example.com,F,Chennai,Tamil Nadu,2022-08-31,Platinum
+496,Customer 0496,customer0496@example.com,Prefer not to say,Jaipur,Rajasthan,2022-09-18,Silver
+497,Customer 0497,customer0497@example.com,M,Mumbai,Maharashtra,2022-02-16,Platinum
+498,Customer 0498,customer0498@example.com,Prefer not to say,Jaipur,Rajasthan,2024-05-18,Platinum
+499,Customer 0499,customer0499@example.com,M,Delhi,Delhi,2023-05-22,Gold
+500,Customer 0500,customer0500@example.com,F,Bengaluru,Karnataka,2023-07-19,Standard
+501,Customer 0501,customer0501@example.com,M,Mumbai,Maharashtra,2025-09-14,Standard
+502,Customer 0502,customer0502@example.com,F,Delhi,Delhi,2023-02-27,Standard
+503,Customer 0503,customer0503@example.com,M,Kochi,Kerala,2022-03-10,Standard
+504,Customer 0504,customer0504@example.com,M,Delhi,Delhi,2022-04-01,Platinum
+505,Customer 0505,customer0505@example.com,F,Delhi,Delhi,2025-01-10,Standard
+506,Customer 0506,customer0506@example.com,M,Bengaluru,Karnataka,2024-10-28,Silver
+507,Customer 0507,customer0507@example.com,Prefer not to say,Kochi,Kerala,2023-10-16,Gold
+508,Customer 0508,customer0508@example.com,F,Delhi,Delhi,2023-09-11,Silver
+509,Customer 0509,customer0509@example.com,M,Kolkata,West Bengal,2023-09-08,Standard
+510,Customer 0510,customer0510@example.com,Prefer not to say,Jaipur,Rajasthan,2025-04-26,Silver
+511,Customer 0511,customer0511@example.com,M,Kolkata,West Bengal,2025-02-12,Standard
+512,Customer 0512,customer0512@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-08-10,Platinum
+513,Customer 0513,customer0513@example.com,Prefer not to say,Jaipur,Rajasthan,2023-10-15,Platinum
+514,Customer 0514,customer0514@example.com,M,Kolkata,West Bengal,2022-11-02,Platinum
+515,Customer 0515,customer0515@example.com,M,Bengaluru,Karnataka,2025-01-06,Silver
+516,Customer 0516,customer0516@example.com,Prefer not to say,Delhi,Delhi,2023-09-08,Silver
+517,Customer 0517,customer0517@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-04-29,Platinum
+518,Customer 0518,customer0518@example.com,Prefer not to say,Kolkata,West Bengal,2025-02-15,Silver
+519,Customer 0519,customer0519@example.com,M,Kolkata,West Bengal,2023-05-13,Silver
+520,Customer 0520,customer0520@example.com,F,Chennai,Tamil Nadu,2025-08-17,Platinum
+521,Customer 0521,customer0521@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-07-09,Silver
+522,Customer 0522,customer0522@example.com,M,Mumbai,Maharashtra,2023-07-04,Standard
+523,Customer 0523,customer0523@example.com,Prefer not to say,Pune,Maharashtra,2023-01-21,Silver
+524,Customer 0524,customer0524@example.com,M,Ahmedabad,Gujarat,2023-03-04,Gold
+525,Customer 0525,customer0525@example.com,F,Mumbai,Maharashtra,2023-03-10,Standard
+526,Customer 0526,customer0526@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-05-12,Silver
+527,Customer 0527,customer0527@example.com,Prefer not to say,Kolkata,West Bengal,2023-05-06,Gold
+528,Customer 0528,customer0528@example.com,M,Hyderabad,Telangana,2024-02-19,Gold
+529,Customer 0529,customer0529@example.com,M,Hyderabad,Telangana,2023-06-20,Platinum
+530,Customer 0530,customer0530@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-07-21,Platinum
+531,Customer 0531,customer0531@example.com,M,Chennai,Tamil Nadu,2023-02-21,Gold
+532,Customer 0532,customer0532@example.com,Prefer not to say,Kolkata,West Bengal,2022-04-04,Silver
+533,Customer 0533,customer0533@example.com,M,Bengaluru,Karnataka,2022-02-03,Platinum
+534,Customer 0534,customer0534@example.com,F,Hyderabad,Telangana,2022-11-09,Gold
+535,Customer 0535,customer0535@example.com,Prefer not to say,Delhi,Delhi,2024-02-17,Silver
+536,Customer 0536,customer0536@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-02-01,Gold
+537,Customer 0537,customer0537@example.com,Prefer not to say,Hyderabad,Telangana,2024-09-27,Platinum
+538,Customer 0538,customer0538@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-12-11,Gold
+539,Customer 0539,customer0539@example.com,Prefer not to say,Bengaluru,Karnataka,2022-10-14,Platinum
+540,Customer 0540,customer0540@example.com,Prefer not to say,Bengaluru,Karnataka,2025-01-15,Standard
+541,Customer 0541,customer0541@example.com,F,Jaipur,Rajasthan,2022-03-11,Standard
+542,Customer 0542,customer0542@example.com,F,Mumbai,Maharashtra,2024-04-24,Silver
+543,Customer 0543,customer0543@example.com,F,Pune,Maharashtra,2025-12-19,Standard
+544,Customer 0544,customer0544@example.com,M,Delhi,Delhi,2024-11-01,Gold
+545,Customer 0545,customer0545@example.com,Prefer not to say,Mumbai,Maharashtra,2025-06-19,Platinum
+546,Customer 0546,customer0546@example.com,F,Ahmedabad,Gujarat,2022-02-02,Platinum
+547,Customer 0547,customer0547@example.com,Prefer not to say,Mumbai,Maharashtra,2022-02-04,Gold
+548,Customer 0548,customer0548@example.com,F,Jaipur,Rajasthan,2023-08-11,Platinum
+549,Customer 0549,customer0549@example.com,F,Bengaluru,Karnataka,2022-08-08,Silver
+550,Customer 0550,customer0550@example.com,Prefer not to say,Delhi,Delhi,2023-01-29,Gold
+551,Customer 0551,customer0551@example.com,M,Chennai,Tamil Nadu,2023-07-02,Standard
+552,Customer 0552,customer0552@example.com,M,Chennai,Tamil Nadu,2024-04-11,Silver
+553,Customer 0553,customer0553@example.com,Prefer not to say,Delhi,Delhi,2023-09-07,Standard
+554,Customer 0554,customer0554@example.com,M,Mumbai,Maharashtra,2022-07-11,Platinum
+555,Customer 0555,customer0555@example.com,M,Kolkata,West Bengal,2025-02-05,Standard
+556,Customer 0556,customer0556@example.com,F,Mumbai,Maharashtra,2025-12-10,Standard
+557,Customer 0557,customer0557@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-06-07,Gold
+558,Customer 0558,customer0558@example.com,Prefer not to say,Kochi,Kerala,2022-07-15,Standard
+559,Customer 0559,customer0559@example.com,Prefer not to say,Delhi,Delhi,2023-03-09,Platinum
+560,Customer 0560,customer0560@example.com,F,Hyderabad,Telangana,2022-04-06,Gold
+561,Customer 0561,customer0561@example.com,Prefer not to say,Jaipur,Rajasthan,2025-02-28,Standard
+562,Customer 0562,customer0562@example.com,F,Bengaluru,Karnataka,2023-10-07,Silver
+563,Customer 0563,customer0563@example.com,Prefer not to say,Kochi,Kerala,2022-10-23,Platinum
+564,Customer 0564,customer0564@example.com,F,Pune,Maharashtra,2023-09-05,Silver
+565,Customer 0565,customer0565@example.com,Prefer not to say,Kochi,Kerala,2024-03-07,Gold
+566,Customer 0566,customer0566@example.com,Prefer not to say,Kolkata,West Bengal,2022-10-14,Standard
+567,Customer 0567,customer0567@example.com,F,Jaipur,Rajasthan,2023-12-10,Standard
+568,Customer 0568,customer0568@example.com,F,Kolkata,West Bengal,2023-04-21,Gold
+569,Customer 0569,customer0569@example.com,Prefer not to say,Kochi,Kerala,2025-06-11,Platinum
+570,Customer 0570,customer0570@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-03-02,Gold
+571,Customer 0571,customer0571@example.com,F,Ahmedabad,Gujarat,2024-10-01,Gold
+572,Customer 0572,customer0572@example.com,M,Jaipur,Rajasthan,2024-02-08,Silver
+573,Customer 0573,customer0573@example.com,M,Kochi,Kerala,2025-09-15,Standard
+574,Customer 0574,customer0574@example.com,F,Kochi,Kerala,2023-08-28,Standard
+575,Customer 0575,customer0575@example.com,F,Pune,Maharashtra,2023-07-03,Platinum
+576,Customer 0576,customer0576@example.com,M,Bengaluru,Karnataka,2024-03-08,Gold
+577,Customer 0577,customer0577@example.com,F,Pune,Maharashtra,2022-07-07,Gold
+578,Customer 0578,customer0578@example.com,M,Ahmedabad,Gujarat,2024-01-08,Standard
+579,Customer 0579,customer0579@example.com,F,Bengaluru,Karnataka,2022-06-28,Platinum
+580,Customer 0580,customer0580@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-02-14,Platinum
+581,Customer 0581,customer0581@example.com,F,Pune,Maharashtra,2022-02-23,Gold
+582,Customer 0582,customer0582@example.com,Prefer not to say,Jaipur,Rajasthan,2022-07-10,Gold
+583,Customer 0583,customer0583@example.com,M,Kolkata,West Bengal,2022-01-26,Platinum
+584,Customer 0584,customer0584@example.com,Prefer not to say,Kolkata,West Bengal,2022-06-23,Silver
+585,Customer 0585,customer0585@example.com,F,Kochi,Kerala,2024-12-03,Platinum
+586,Customer 0586,customer0586@example.com,M,Bengaluru,Karnataka,2022-10-12,Gold
+587,Customer 0587,customer0587@example.com,F,Hyderabad,Telangana,2024-10-06,Standard
+588,Customer 0588,customer0588@example.com,M,Bengaluru,Karnataka,2024-06-09,Platinum
+589,Customer 0589,customer0589@example.com,F,Hyderabad,Telangana,2024-09-18,Gold
+590,Customer 0590,customer0590@example.com,Prefer not to say,Hyderabad,Telangana,2023-05-21,Platinum
+591,Customer 0591,customer0591@example.com,F,Kochi,Kerala,2025-06-16,Platinum
+592,Customer 0592,customer0592@example.com,M,Pune,Maharashtra,2022-10-05,Standard
+593,Customer 0593,customer0593@example.com,Prefer not to say,Kolkata,West Bengal,2023-11-12,Platinum
+594,Customer 0594,customer0594@example.com,M,Chennai,Tamil Nadu,2024-06-20,Platinum
+595,Customer 0595,customer0595@example.com,M,Kochi,Kerala,2022-10-06,Gold
+596,Customer 0596,customer0596@example.com,F,Kochi,Kerala,2025-11-24,Platinum
+597,Customer 0597,customer0597@example.com,M,Chennai,Tamil Nadu,2022-12-30,Gold
+598,Customer 0598,customer0598@example.com,Prefer not to say,Hyderabad,Telangana,2025-11-24,Platinum
+599,Customer 0599,customer0599@example.com,M,Kochi,Kerala,2023-05-12,Platinum
+600,Customer 0600,customer0600@example.com,M,Hyderabad,Telangana,2024-03-15,Standard
+601,Customer 0601,customer0601@example.com,Prefer not to say,Kochi,Kerala,2023-02-14,Silver
+602,Customer 0602,customer0602@example.com,Prefer not to say,Jaipur,Rajasthan,2022-02-25,Platinum
+603,Customer 0603,customer0603@example.com,M,Delhi,Delhi,2024-06-16,Standard
+604,Customer 0604,customer0604@example.com,M,Kolkata,West Bengal,2025-10-10,Silver
+605,Customer 0605,customer0605@example.com,M,Hyderabad,Telangana,2023-05-11,Silver
+606,Customer 0606,customer0606@example.com,F,Kolkata,West Bengal,2024-02-12,Platinum
+607,Customer 0607,customer0607@example.com,Prefer not to say,Kochi,Kerala,2024-09-08,Platinum
+608,Customer 0608,customer0608@example.com,Prefer not to say,Jaipur,Rajasthan,2024-11-03,Platinum
+609,Customer 0609,customer0609@example.com,M,Jaipur,Rajasthan,2022-03-17,Standard
+610,Customer 0610,customer0610@example.com,Prefer not to say,Pune,Maharashtra,2023-05-24,Gold
+611,Customer 0611,customer0611@example.com,Prefer not to say,Bengaluru,Karnataka,2025-08-18,Standard
+612,Customer 0612,customer0612@example.com,Prefer not to say,Kochi,Kerala,2025-08-14,Platinum
+613,Customer 0613,customer0613@example.com,F,Chennai,Tamil Nadu,2024-05-31,Standard
+614,Customer 0614,customer0614@example.com,F,Pune,Maharashtra,2023-06-14,Silver
+615,Customer 0615,customer0615@example.com,M,Ahmedabad,Gujarat,2024-02-06,Platinum
+616,Customer 0616,customer0616@example.com,Prefer not to say,Kochi,Kerala,2025-11-15,Silver
+617,Customer 0617,customer0617@example.com,M,Chennai,Tamil Nadu,2022-02-20,Standard
+618,Customer 0618,customer0618@example.com,F,Hyderabad,Telangana,2024-05-01,Standard
+619,Customer 0619,customer0619@example.com,M,Bengaluru,Karnataka,2023-12-15,Gold
+620,Customer 0620,customer0620@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-02-28,Platinum
+621,Customer 0621,customer0621@example.com,F,Chennai,Tamil Nadu,2024-09-02,Platinum
+622,Customer 0622,customer0622@example.com,F,Ahmedabad,Gujarat,2023-10-16,Gold
+623,Customer 0623,customer0623@example.com,F,Mumbai,Maharashtra,2025-12-26,Standard
+624,Customer 0624,customer0624@example.com,F,Chennai,Tamil Nadu,2025-08-20,Silver
+625,Customer 0625,customer0625@example.com,F,Delhi,Delhi,2024-11-22,Silver
+626,Customer 0626,customer0626@example.com,M,Chennai,Tamil Nadu,2025-02-20,Platinum
+627,Customer 0627,customer0627@example.com,Prefer not to say,Delhi,Delhi,2024-04-09,Silver
+628,Customer 0628,customer0628@example.com,Prefer not to say,Bengaluru,Karnataka,2025-08-04,Platinum
+629,Customer 0629,customer0629@example.com,Prefer not to say,Kolkata,West Bengal,2022-03-01,Silver
+630,Customer 0630,customer0630@example.com,M,Ahmedabad,Gujarat,2025-04-27,Platinum
+631,Customer 0631,customer0631@example.com,F,Mumbai,Maharashtra,2025-12-14,Silver
+632,Customer 0632,customer0632@example.com,F,Hyderabad,Telangana,2025-12-12,Standard
+633,Customer 0633,customer0633@example.com,M,Jaipur,Rajasthan,2023-01-18,Gold
+634,Customer 0634,customer0634@example.com,F,Delhi,Delhi,2024-07-26,Gold
+635,Customer 0635,customer0635@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-12-16,Gold
+636,Customer 0636,customer0636@example.com,Prefer not to say,Kochi,Kerala,2024-03-06,Platinum
+637,Customer 0637,customer0637@example.com,M,Kochi,Kerala,2022-08-22,Gold
+638,Customer 0638,customer0638@example.com,F,Ahmedabad,Gujarat,2025-06-18,Gold
+639,Customer 0639,customer0639@example.com,F,Kochi,Kerala,2025-04-23,Silver
+640,Customer 0640,customer0640@example.com,F,Chennai,Tamil Nadu,2022-08-30,Gold
+641,Customer 0641,customer0641@example.com,M,Pune,Maharashtra,2023-01-10,Silver
+642,Customer 0642,customer0642@example.com,M,Jaipur,Rajasthan,2024-03-06,Silver
+643,Customer 0643,customer0643@example.com,M,Kochi,Kerala,2024-02-25,Silver
+644,Customer 0644,customer0644@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-07-25,Silver
+645,Customer 0645,customer0645@example.com,M,Jaipur,Rajasthan,2022-12-08,Gold
+646,Customer 0646,customer0646@example.com,M,Bengaluru,Karnataka,2023-01-19,Platinum
+647,Customer 0647,customer0647@example.com,M,Kochi,Kerala,2022-04-20,Standard
+648,Customer 0648,customer0648@example.com,F,Ahmedabad,Gujarat,2022-10-07,Platinum
+649,Customer 0649,customer0649@example.com,Prefer not to say,Jaipur,Rajasthan,2024-11-01,Platinum
+650,Customer 0650,customer0650@example.com,M,Kolkata,West Bengal,2025-11-03,Platinum
+651,Customer 0651,customer0651@example.com,F,Ahmedabad,Gujarat,2024-09-27,Standard
+652,Customer 0652,customer0652@example.com,F,Kochi,Kerala,2022-03-05,Gold
+653,Customer 0653,customer0653@example.com,F,Mumbai,Maharashtra,2023-07-17,Gold
+654,Customer 0654,customer0654@example.com,Prefer not to say,Bengaluru,Karnataka,2024-07-25,Platinum
+655,Customer 0655,customer0655@example.com,F,Jaipur,Rajasthan,2024-11-12,Standard
+656,Customer 0656,customer0656@example.com,M,Hyderabad,Telangana,2025-01-17,Standard
+657,Customer 0657,customer0657@example.com,F,Ahmedabad,Gujarat,2025-01-23,Platinum
+658,Customer 0658,customer0658@example.com,F,Pune,Maharashtra,2025-08-31,Gold
+659,Customer 0659,customer0659@example.com,M,Mumbai,Maharashtra,2024-07-10,Gold
+660,Customer 0660,customer0660@example.com,F,Pune,Maharashtra,2024-06-18,Silver
+661,Customer 0661,customer0661@example.com,Prefer not to say,Delhi,Delhi,2025-04-19,Gold
+662,Customer 0662,customer0662@example.com,M,Kochi,Kerala,2025-07-19,Silver
+663,Customer 0663,customer0663@example.com,F,Kochi,Kerala,2022-10-13,Silver
+664,Customer 0664,customer0664@example.com,M,Mumbai,Maharashtra,2025-03-13,Gold
+665,Customer 0665,customer0665@example.com,F,Kochi,Kerala,2025-01-08,Gold
+666,Customer 0666,customer0666@example.com,Prefer not to say,Hyderabad,Telangana,2023-08-16,Gold
+667,Customer 0667,customer0667@example.com,F,Jaipur,Rajasthan,2025-10-23,Silver
+668,Customer 0668,customer0668@example.com,M,Kolkata,West Bengal,2022-05-02,Silver
+669,Customer 0669,customer0669@example.com,F,Bengaluru,Karnataka,2023-05-27,Gold
+670,Customer 0670,customer0670@example.com,M,Delhi,Delhi,2025-10-16,Platinum
+671,Customer 0671,customer0671@example.com,Prefer not to say,Bengaluru,Karnataka,2025-03-28,Gold
+672,Customer 0672,customer0672@example.com,M,Kolkata,West Bengal,2024-02-08,Standard
+673,Customer 0673,customer0673@example.com,Prefer not to say,Pune,Maharashtra,2024-04-05,Gold
+674,Customer 0674,customer0674@example.com,M,Chennai,Tamil Nadu,2024-07-20,Gold
+675,Customer 0675,customer0675@example.com,Prefer not to say,Kochi,Kerala,2022-01-06,Standard
+676,Customer 0676,customer0676@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-07-24,Gold
+677,Customer 0677,customer0677@example.com,M,Pune,Maharashtra,2024-12-30,Silver
+678,Customer 0678,customer0678@example.com,M,Kolkata,West Bengal,2023-03-10,Gold
+679,Customer 0679,customer0679@example.com,M,Chennai,Tamil Nadu,2023-08-04,Silver
+680,Customer 0680,customer0680@example.com,M,Kochi,Kerala,2024-09-20,Standard
+681,Customer 0681,customer0681@example.com,Prefer not to say,Mumbai,Maharashtra,2022-07-23,Platinum
+682,Customer 0682,customer0682@example.com,F,Mumbai,Maharashtra,2022-09-12,Platinum
+683,Customer 0683,customer0683@example.com,M,Ahmedabad,Gujarat,2022-01-02,Silver
+684,Customer 0684,customer0684@example.com,M,Bengaluru,Karnataka,2025-08-24,Silver
+685,Customer 0685,customer0685@example.com,Prefer not to say,Hyderabad,Telangana,2022-07-11,Gold
+686,Customer 0686,customer0686@example.com,M,Hyderabad,Telangana,2022-06-18,Silver
+687,Customer 0687,customer0687@example.com,Prefer not to say,Mumbai,Maharashtra,2024-03-22,Gold
+688,Customer 0688,customer0688@example.com,Prefer not to say,Delhi,Delhi,2024-05-29,Standard
+689,Customer 0689,customer0689@example.com,F,Pune,Maharashtra,2022-01-03,Platinum
+690,Customer 0690,customer0690@example.com,Prefer not to say,Pune,Maharashtra,2022-09-29,Silver
+691,Customer 0691,customer0691@example.com,M,Jaipur,Rajasthan,2025-10-24,Standard
+692,Customer 0692,customer0692@example.com,M,Mumbai,Maharashtra,2025-11-25,Standard
+693,Customer 0693,customer0693@example.com,F,Kolkata,West Bengal,2025-11-22,Platinum
+694,Customer 0694,customer0694@example.com,M,Pune,Maharashtra,2023-04-14,Standard
+695,Customer 0695,customer0695@example.com,M,Pune,Maharashtra,2022-07-31,Gold
+696,Customer 0696,customer0696@example.com,M,Hyderabad,Telangana,2022-10-08,Silver
+697,Customer 0697,customer0697@example.com,Prefer not to say,Bengaluru,Karnataka,2022-05-21,Standard
+698,Customer 0698,customer0698@example.com,F,Kochi,Kerala,2025-08-24,Platinum
+699,Customer 0699,customer0699@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-03-13,Silver
+700,Customer 0700,customer0700@example.com,Prefer not to say,Kolkata,West Bengal,2025-06-15,Platinum
+701,Customer 0701,customer0701@example.com,F,Delhi,Delhi,2022-06-27,Silver
+702,Customer 0702,customer0702@example.com,Prefer not to say,Pune,Maharashtra,2025-04-22,Platinum
+703,Customer 0703,customer0703@example.com,M,Chennai,Tamil Nadu,2024-05-29,Silver
+704,Customer 0704,customer0704@example.com,Prefer not to say,Delhi,Delhi,2023-07-22,Standard
+705,Customer 0705,customer0705@example.com,Prefer not to say,Delhi,Delhi,2025-02-07,Gold
+706,Customer 0706,customer0706@example.com,M,Mumbai,Maharashtra,2025-09-10,Silver
+707,Customer 0707,customer0707@example.com,Prefer not to say,Jaipur,Rajasthan,2025-05-27,Silver
+708,Customer 0708,customer0708@example.com,Prefer not to say,Kolkata,West Bengal,2023-08-29,Standard
+709,Customer 0709,customer0709@example.com,M,Delhi,Delhi,2024-10-10,Standard
+710,Customer 0710,customer0710@example.com,Prefer not to say,Delhi,Delhi,2024-10-20,Standard
+711,Customer 0711,customer0711@example.com,M,Jaipur,Rajasthan,2022-01-25,Gold
+712,Customer 0712,customer0712@example.com,Prefer not to say,Bengaluru,Karnataka,2024-03-03,Platinum
+713,Customer 0713,customer0713@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-01-23,Silver
+714,Customer 0714,customer0714@example.com,F,Ahmedabad,Gujarat,2022-05-30,Standard
+715,Customer 0715,customer0715@example.com,F,Mumbai,Maharashtra,2023-06-21,Standard
+716,Customer 0716,customer0716@example.com,Prefer not to say,Mumbai,Maharashtra,2024-03-26,Gold
+717,Customer 0717,customer0717@example.com,M,Jaipur,Rajasthan,2024-04-30,Platinum
+718,Customer 0718,customer0718@example.com,Prefer not to say,Pune,Maharashtra,2025-08-04,Silver
+719,Customer 0719,customer0719@example.com,M,Hyderabad,Telangana,2022-06-21,Standard
+720,Customer 0720,customer0720@example.com,F,Jaipur,Rajasthan,2023-02-21,Gold
+721,Customer 0721,customer0721@example.com,Prefer not to say,Kolkata,West Bengal,2025-04-16,Standard
+722,Customer 0722,customer0722@example.com,M,Hyderabad,Telangana,2025-12-01,Silver
+723,Customer 0723,customer0723@example.com,F,Mumbai,Maharashtra,2023-05-16,Platinum
+724,Customer 0724,customer0724@example.com,Prefer not to say,Pune,Maharashtra,2024-07-17,Standard
+725,Customer 0725,customer0725@example.com,Prefer not to say,Hyderabad,Telangana,2025-09-26,Silver
+726,Customer 0726,customer0726@example.com,Prefer not to say,Pune,Maharashtra,2022-01-26,Silver
+727,Customer 0727,customer0727@example.com,M,Mumbai,Maharashtra,2022-12-02,Gold
+728,Customer 0728,customer0728@example.com,Prefer not to say,Jaipur,Rajasthan,2024-11-25,Gold
+729,Customer 0729,customer0729@example.com,F,Bengaluru,Karnataka,2024-02-01,Gold
+730,Customer 0730,customer0730@example.com,M,Pune,Maharashtra,2022-03-02,Platinum
+731,Customer 0731,customer0731@example.com,F,Hyderabad,Telangana,2024-12-08,Gold
+732,Customer 0732,customer0732@example.com,F,Kochi,Kerala,2025-07-09,Platinum
+733,Customer 0733,customer0733@example.com,M,Ahmedabad,Gujarat,2024-11-12,Standard
+734,Customer 0734,customer0734@example.com,F,Ahmedabad,Gujarat,2025-03-06,Gold
+735,Customer 0735,customer0735@example.com,F,Bengaluru,Karnataka,2023-06-07,Standard
+736,Customer 0736,customer0736@example.com,F,Delhi,Delhi,2024-11-08,Standard
+737,Customer 0737,customer0737@example.com,F,Mumbai,Maharashtra,2023-05-16,Platinum
+738,Customer 0738,customer0738@example.com,F,Chennai,Tamil Nadu,2024-02-24,Silver
+739,Customer 0739,customer0739@example.com,Prefer not to say,Mumbai,Maharashtra,2025-02-06,Platinum
+740,Customer 0740,customer0740@example.com,F,Delhi,Delhi,2023-10-22,Platinum
+741,Customer 0741,customer0741@example.com,F,Chennai,Tamil Nadu,2023-07-10,Gold
+742,Customer 0742,customer0742@example.com,Prefer not to say,Pune,Maharashtra,2024-10-25,Standard
+743,Customer 0743,customer0743@example.com,Prefer not to say,Bengaluru,Karnataka,2023-04-03,Standard
+744,Customer 0744,customer0744@example.com,M,Kolkata,West Bengal,2022-05-22,Gold
+745,Customer 0745,customer0745@example.com,F,Hyderabad,Telangana,2023-11-02,Platinum
+746,Customer 0746,customer0746@example.com,F,Mumbai,Maharashtra,2024-01-26,Gold
+747,Customer 0747,customer0747@example.com,Prefer not to say,Kochi,Kerala,2023-09-15,Silver
+748,Customer 0748,customer0748@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-01-25,Platinum
+749,Customer 0749,customer0749@example.com,F,Delhi,Delhi,2025-01-24,Silver
+750,Customer 0750,customer0750@example.com,F,Mumbai,Maharashtra,2024-04-19,Silver
+751,Customer 0751,customer0751@example.com,Prefer not to say,Jaipur,Rajasthan,2023-12-11,Standard
+752,Customer 0752,customer0752@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-01-03,Platinum
+753,Customer 0753,customer0753@example.com,F,Hyderabad,Telangana,2022-08-01,Silver
+754,Customer 0754,customer0754@example.com,F,Kolkata,West Bengal,2024-10-04,Silver
+755,Customer 0755,customer0755@example.com,F,Hyderabad,Telangana,2022-07-10,Silver
+756,Customer 0756,customer0756@example.com,Prefer not to say,Jaipur,Rajasthan,2024-04-25,Gold
+757,Customer 0757,customer0757@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-06-23,Standard
+758,Customer 0758,customer0758@example.com,Prefer not to say,Jaipur,Rajasthan,2022-10-01,Platinum
+759,Customer 0759,customer0759@example.com,Prefer not to say,Pune,Maharashtra,2025-04-27,Standard
+760,Customer 0760,customer0760@example.com,F,Kolkata,West Bengal,2025-09-18,Silver
+761,Customer 0761,customer0761@example.com,M,Hyderabad,Telangana,2023-06-19,Platinum
+762,Customer 0762,customer0762@example.com,M,Chennai,Tamil Nadu,2023-10-14,Gold
+763,Customer 0763,customer0763@example.com,F,Delhi,Delhi,2022-06-02,Silver
+764,Customer 0764,customer0764@example.com,F,Kochi,Kerala,2022-08-12,Standard
+765,Customer 0765,customer0765@example.com,M,Bengaluru,Karnataka,2024-07-09,Gold
+766,Customer 0766,customer0766@example.com,Prefer not to say,Kolkata,West Bengal,2022-09-05,Gold
+767,Customer 0767,customer0767@example.com,M,Delhi,Delhi,2024-07-14,Platinum
+768,Customer 0768,customer0768@example.com,F,Hyderabad,Telangana,2022-09-03,Silver
+769,Customer 0769,customer0769@example.com,Prefer not to say,Hyderabad,Telangana,2025-12-14,Standard
+770,Customer 0770,customer0770@example.com,F,Delhi,Delhi,2023-11-03,Standard
+771,Customer 0771,customer0771@example.com,M,Delhi,Delhi,2023-12-30,Standard
+772,Customer 0772,customer0772@example.com,F,Hyderabad,Telangana,2023-06-17,Standard
+773,Customer 0773,customer0773@example.com,Prefer not to say,Kolkata,West Bengal,2024-07-15,Silver
+774,Customer 0774,customer0774@example.com,F,Pune,Maharashtra,2024-08-04,Silver
+775,Customer 0775,customer0775@example.com,F,Pune,Maharashtra,2022-01-25,Silver
+776,Customer 0776,customer0776@example.com,M,Bengaluru,Karnataka,2023-02-10,Gold
+777,Customer 0777,customer0777@example.com,Prefer not to say,Pune,Maharashtra,2025-04-07,Gold
+778,Customer 0778,customer0778@example.com,F,Pune,Maharashtra,2022-02-14,Silver
+779,Customer 0779,customer0779@example.com,F,Ahmedabad,Gujarat,2022-09-21,Gold
+780,Customer 0780,customer0780@example.com,M,Pune,Maharashtra,2022-03-29,Standard
+781,Customer 0781,customer0781@example.com,M,Bengaluru,Karnataka,2025-03-21,Platinum
+782,Customer 0782,customer0782@example.com,M,Ahmedabad,Gujarat,2022-03-02,Platinum
+783,Customer 0783,customer0783@example.com,F,Bengaluru,Karnataka,2023-12-26,Silver
+784,Customer 0784,customer0784@example.com,M,Hyderabad,Telangana,2023-07-28,Silver
+785,Customer 0785,customer0785@example.com,Prefer not to say,Mumbai,Maharashtra,2025-06-11,Silver
+786,Customer 0786,customer0786@example.com,M,Hyderabad,Telangana,2024-10-18,Platinum
+787,Customer 0787,customer0787@example.com,M,Mumbai,Maharashtra,2022-06-29,Platinum
+788,Customer 0788,customer0788@example.com,F,Bengaluru,Karnataka,2024-05-08,Silver
+789,Customer 0789,customer0789@example.com,M,Jaipur,Rajasthan,2022-02-09,Gold
+790,Customer 0790,customer0790@example.com,M,Ahmedabad,Gujarat,2025-01-20,Gold
+791,Customer 0791,customer0791@example.com,M,Kochi,Kerala,2024-10-25,Platinum
+792,Customer 0792,customer0792@example.com,F,Hyderabad,Telangana,2023-01-04,Gold
+793,Customer 0793,customer0793@example.com,F,Kochi,Kerala,2023-03-25,Gold
+794,Customer 0794,customer0794@example.com,Prefer not to say,Mumbai,Maharashtra,2024-08-24,Gold
+795,Customer 0795,customer0795@example.com,F,Kochi,Kerala,2023-04-22,Standard
+796,Customer 0796,customer0796@example.com,F,Delhi,Delhi,2025-09-07,Gold
+797,Customer 0797,customer0797@example.com,F,Jaipur,Rajasthan,2022-04-25,Platinum
+798,Customer 0798,customer0798@example.com,F,Chennai,Tamil Nadu,2022-12-22,Silver
+799,Customer 0799,customer0799@example.com,Prefer not to say,Kochi,Kerala,2023-10-14,Gold
+800,Customer 0800,customer0800@example.com,Prefer not to say,Kochi,Kerala,2022-02-27,Gold
+801,Customer 0801,customer0801@example.com,F,Kochi,Kerala,2025-02-28,Silver
+802,Customer 0802,customer0802@example.com,M,Ahmedabad,Gujarat,2025-01-15,Silver
+803,Customer 0803,customer0803@example.com,F,Ahmedabad,Gujarat,2022-03-19,Standard
+804,Customer 0804,customer0804@example.com,F,Delhi,Delhi,2025-05-17,Standard
+805,Customer 0805,customer0805@example.com,F,Jaipur,Rajasthan,2024-09-05,Gold
+806,Customer 0806,customer0806@example.com,F,Kochi,Kerala,2023-02-17,Gold
+807,Customer 0807,customer0807@example.com,F,Bengaluru,Karnataka,2023-10-25,Standard
+808,Customer 0808,customer0808@example.com,Prefer not to say,Bengaluru,Karnataka,2025-04-16,Silver
+809,Customer 0809,customer0809@example.com,M,Pune,Maharashtra,2024-12-13,Standard
+810,Customer 0810,customer0810@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-12-13,Platinum
+811,Customer 0811,customer0811@example.com,M,Kochi,Kerala,2022-07-26,Gold
+812,Customer 0812,customer0812@example.com,F,Chennai,Tamil Nadu,2022-10-07,Platinum
+813,Customer 0813,customer0813@example.com,M,Ahmedabad,Gujarat,2025-08-22,Silver
+814,Customer 0814,customer0814@example.com,Prefer not to say,Jaipur,Rajasthan,2025-11-21,Gold
+815,Customer 0815,customer0815@example.com,Prefer not to say,Delhi,Delhi,2025-09-25,Silver
+816,Customer 0816,customer0816@example.com,Prefer not to say,Kolkata,West Bengal,2023-09-21,Gold
+817,Customer 0817,customer0817@example.com,Prefer not to say,Bengaluru,Karnataka,2022-12-30,Standard
+818,Customer 0818,customer0818@example.com,Prefer not to say,Kochi,Kerala,2024-03-12,Standard
+819,Customer 0819,customer0819@example.com,M,Bengaluru,Karnataka,2025-05-18,Silver
+820,Customer 0820,customer0820@example.com,M,Kochi,Kerala,2022-08-02,Silver
+821,Customer 0821,customer0821@example.com,F,Chennai,Tamil Nadu,2022-06-09,Gold
+822,Customer 0822,customer0822@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-12-10,Standard
+823,Customer 0823,customer0823@example.com,F,Chennai,Tamil Nadu,2024-07-03,Gold
+824,Customer 0824,customer0824@example.com,Prefer not to say,Delhi,Delhi,2023-05-27,Standard
+825,Customer 0825,customer0825@example.com,F,Chennai,Tamil Nadu,2023-06-10,Standard
+826,Customer 0826,customer0826@example.com,M,Mumbai,Maharashtra,2024-03-01,Platinum
+827,Customer 0827,customer0827@example.com,M,Bengaluru,Karnataka,2024-04-27,Platinum
+828,Customer 0828,customer0828@example.com,M,Chennai,Tamil Nadu,2025-01-23,Standard
+829,Customer 0829,customer0829@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-03-29,Silver
+830,Customer 0830,customer0830@example.com,F,Bengaluru,Karnataka,2024-07-13,Standard
+831,Customer 0831,customer0831@example.com,M,Hyderabad,Telangana,2022-02-11,Gold
+832,Customer 0832,customer0832@example.com,M,Pune,Maharashtra,2022-06-01,Silver
+833,Customer 0833,customer0833@example.com,Prefer not to say,Kolkata,West Bengal,2022-11-26,Standard
+834,Customer 0834,customer0834@example.com,M,Jaipur,Rajasthan,2022-07-10,Platinum
+835,Customer 0835,customer0835@example.com,Prefer not to say,Mumbai,Maharashtra,2024-06-02,Silver
+836,Customer 0836,customer0836@example.com,F,Kochi,Kerala,2024-06-08,Standard
+837,Customer 0837,customer0837@example.com,F,Pune,Maharashtra,2023-11-10,Silver
+838,Customer 0838,customer0838@example.com,Prefer not to say,Kolkata,West Bengal,2025-11-28,Gold
+839,Customer 0839,customer0839@example.com,F,Hyderabad,Telangana,2023-09-02,Standard
+840,Customer 0840,customer0840@example.com,Prefer not to say,Mumbai,Maharashtra,2024-03-15,Platinum
+841,Customer 0841,customer0841@example.com,M,Bengaluru,Karnataka,2022-04-22,Standard
+842,Customer 0842,customer0842@example.com,M,Kolkata,West Bengal,2022-06-29,Platinum
+843,Customer 0843,customer0843@example.com,F,Delhi,Delhi,2022-07-18,Silver
+844,Customer 0844,customer0844@example.com,M,Bengaluru,Karnataka,2025-07-31,Standard
+845,Customer 0845,customer0845@example.com,M,Ahmedabad,Gujarat,2022-08-25,Platinum
+846,Customer 0846,customer0846@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-09-28,Gold
+847,Customer 0847,customer0847@example.com,Prefer not to say,Pune,Maharashtra,2025-08-07,Platinum
+848,Customer 0848,customer0848@example.com,M,Bengaluru,Karnataka,2024-01-30,Gold
+849,Customer 0849,customer0849@example.com,F,Bengaluru,Karnataka,2024-07-01,Gold
+850,Customer 0850,customer0850@example.com,M,Ahmedabad,Gujarat,2024-08-10,Silver
+851,Customer 0851,customer0851@example.com,F,Hyderabad,Telangana,2025-03-01,Silver
+852,Customer 0852,customer0852@example.com,Prefer not to say,Pune,Maharashtra,2022-06-25,Gold
+853,Customer 0853,customer0853@example.com,Prefer not to say,Jaipur,Rajasthan,2024-04-27,Silver
+854,Customer 0854,customer0854@example.com,M,Jaipur,Rajasthan,2022-05-05,Platinum
+855,Customer 0855,customer0855@example.com,M,Jaipur,Rajasthan,2025-11-08,Silver
+856,Customer 0856,customer0856@example.com,F,Ahmedabad,Gujarat,2023-09-05,Platinum
+857,Customer 0857,customer0857@example.com,Prefer not to say,Mumbai,Maharashtra,2024-10-25,Silver
+858,Customer 0858,customer0858@example.com,F,Pune,Maharashtra,2024-07-08,Silver
+859,Customer 0859,customer0859@example.com,F,Delhi,Delhi,2023-01-30,Standard
+860,Customer 0860,customer0860@example.com,Prefer not to say,Kolkata,West Bengal,2022-06-10,Platinum
+861,Customer 0861,customer0861@example.com,F,Delhi,Delhi,2025-07-08,Gold
+862,Customer 0862,customer0862@example.com,F,Chennai,Tamil Nadu,2022-05-18,Platinum
+863,Customer 0863,customer0863@example.com,Prefer not to say,Jaipur,Rajasthan,2024-03-24,Gold
+864,Customer 0864,customer0864@example.com,M,Hyderabad,Telangana,2024-11-30,Standard
+865,Customer 0865,customer0865@example.com,Prefer not to say,Kochi,Kerala,2025-04-18,Platinum
+866,Customer 0866,customer0866@example.com,F,Pune,Maharashtra,2024-04-28,Silver
+867,Customer 0867,customer0867@example.com,Prefer not to say,Kochi,Kerala,2025-04-19,Standard
+868,Customer 0868,customer0868@example.com,F,Pune,Maharashtra,2025-02-26,Gold
+869,Customer 0869,customer0869@example.com,M,Jaipur,Rajasthan,2023-12-06,Gold
+870,Customer 0870,customer0870@example.com,M,Kolkata,West Bengal,2025-09-03,Platinum
+871,Customer 0871,customer0871@example.com,M,Mumbai,Maharashtra,2022-12-19,Platinum
+872,Customer 0872,customer0872@example.com,Prefer not to say,Bengaluru,Karnataka,2025-06-20,Platinum
+873,Customer 0873,customer0873@example.com,M,Mumbai,Maharashtra,2024-03-21,Silver
+874,Customer 0874,customer0874@example.com,M,Mumbai,Maharashtra,2024-08-31,Gold
+875,Customer 0875,customer0875@example.com,M,Mumbai,Maharashtra,2023-11-23,Gold
+876,Customer 0876,customer0876@example.com,Prefer not to say,Hyderabad,Telangana,2024-10-03,Standard
+877,Customer 0877,customer0877@example.com,M,Delhi,Delhi,2022-10-03,Platinum
+878,Customer 0878,customer0878@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-07-06,Platinum
+879,Customer 0879,customer0879@example.com,F,Kochi,Kerala,2025-08-15,Silver
+880,Customer 0880,customer0880@example.com,M,Ahmedabad,Gujarat,2023-03-09,Platinum
+881,Customer 0881,customer0881@example.com,F,Jaipur,Rajasthan,2024-02-05,Silver
+882,Customer 0882,customer0882@example.com,Prefer not to say,Pune,Maharashtra,2023-09-30,Platinum
+883,Customer 0883,customer0883@example.com,Prefer not to say,Bengaluru,Karnataka,2024-12-09,Standard
+884,Customer 0884,customer0884@example.com,F,Bengaluru,Karnataka,2023-01-30,Standard
+885,Customer 0885,customer0885@example.com,M,Delhi,Delhi,2022-03-09,Standard
+886,Customer 0886,customer0886@example.com,F,Chennai,Tamil Nadu,2025-12-14,Gold
+887,Customer 0887,customer0887@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-08-08,Platinum
+888,Customer 0888,customer0888@example.com,F,Pune,Maharashtra,2025-10-27,Silver
+889,Customer 0889,customer0889@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-09-28,Platinum
+890,Customer 0890,customer0890@example.com,Prefer not to say,Bengaluru,Karnataka,2024-08-29,Gold
+891,Customer 0891,customer0891@example.com,M,Chennai,Tamil Nadu,2022-12-01,Standard
+892,Customer 0892,customer0892@example.com,M,Hyderabad,Telangana,2022-02-26,Standard
+893,Customer 0893,customer0893@example.com,F,Bengaluru,Karnataka,2025-03-17,Silver
+894,Customer 0894,customer0894@example.com,F,Delhi,Delhi,2025-10-19,Gold
+895,Customer 0895,customer0895@example.com,F,Kolkata,West Bengal,2024-11-17,Standard
+896,Customer 0896,customer0896@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-09-28,Silver
+897,Customer 0897,customer0897@example.com,F,Kochi,Kerala,2022-01-18,Gold
+898,Customer 0898,customer0898@example.com,Prefer not to say,Kochi,Kerala,2023-09-18,Gold
+899,Customer 0899,customer0899@example.com,M,Kolkata,West Bengal,2024-02-11,Platinum
+900,Customer 0900,customer0900@example.com,M,Hyderabad,Telangana,2023-03-23,Gold
+901,Customer 0901,customer0901@example.com,M,Jaipur,Rajasthan,2025-07-01,Standard
+902,Customer 0902,customer0902@example.com,Prefer not to say,Mumbai,Maharashtra,2024-11-13,Gold
+903,Customer 0903,customer0903@example.com,Prefer not to say,Jaipur,Rajasthan,2025-08-18,Gold
+904,Customer 0904,customer0904@example.com,F,Hyderabad,Telangana,2025-11-02,Platinum
+905,Customer 0905,customer0905@example.com,M,Pune,Maharashtra,2023-11-20,Gold
+906,Customer 0906,customer0906@example.com,Prefer not to say,Hyderabad,Telangana,2023-06-19,Gold
+907,Customer 0907,customer0907@example.com,Prefer not to say,Delhi,Delhi,2022-11-04,Silver
+908,Customer 0908,customer0908@example.com,M,Mumbai,Maharashtra,2025-05-13,Gold
+909,Customer 0909,customer0909@example.com,Prefer not to say,Bengaluru,Karnataka,2022-02-22,Platinum
+910,Customer 0910,customer0910@example.com,M,Hyderabad,Telangana,2023-06-16,Platinum
+911,Customer 0911,customer0911@example.com,Prefer not to say,Kolkata,West Bengal,2022-03-14,Silver
+912,Customer 0912,customer0912@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-04-01,Platinum
+913,Customer 0913,customer0913@example.com,M,Chennai,Tamil Nadu,2024-11-04,Silver
+914,Customer 0914,customer0914@example.com,M,Jaipur,Rajasthan,2023-01-06,Standard
+915,Customer 0915,customer0915@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-09-20,Gold
+916,Customer 0916,customer0916@example.com,Prefer not to say,Jaipur,Rajasthan,2023-01-10,Gold
+917,Customer 0917,customer0917@example.com,M,Pune,Maharashtra,2023-04-01,Silver
+918,Customer 0918,customer0918@example.com,M,Hyderabad,Telangana,2024-05-11,Gold
+919,Customer 0919,customer0919@example.com,M,Hyderabad,Telangana,2025-04-14,Platinum
+920,Customer 0920,customer0920@example.com,F,Pune,Maharashtra,2024-08-21,Standard
+921,Customer 0921,customer0921@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-02-03,Standard
+922,Customer 0922,customer0922@example.com,M,Kolkata,West Bengal,2024-12-21,Platinum
+923,Customer 0923,customer0923@example.com,F,Mumbai,Maharashtra,2022-11-05,Silver
+924,Customer 0924,customer0924@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-04-18,Platinum
+925,Customer 0925,customer0925@example.com,Prefer not to say,Bengaluru,Karnataka,2023-10-10,Silver
+926,Customer 0926,customer0926@example.com,M,Pune,Maharashtra,2024-09-25,Silver
+927,Customer 0927,customer0927@example.com,F,Chennai,Tamil Nadu,2025-07-23,Standard
+928,Customer 0928,customer0928@example.com,F,Ahmedabad,Gujarat,2023-07-15,Silver
+929,Customer 0929,customer0929@example.com,M,Kochi,Kerala,2022-11-21,Standard
+930,Customer 0930,customer0930@example.com,M,Bengaluru,Karnataka,2025-06-12,Platinum
+931,Customer 0931,customer0931@example.com,M,Kolkata,West Bengal,2024-05-28,Platinum
+932,Customer 0932,customer0932@example.com,Prefer not to say,Mumbai,Maharashtra,2022-03-19,Silver
+933,Customer 0933,customer0933@example.com,M,Chennai,Tamil Nadu,2022-01-29,Silver
+934,Customer 0934,customer0934@example.com,F,Mumbai,Maharashtra,2025-10-17,Silver
+935,Customer 0935,customer0935@example.com,M,Delhi,Delhi,2025-11-21,Gold
+936,Customer 0936,customer0936@example.com,M,Bengaluru,Karnataka,2022-07-30,Gold
+937,Customer 0937,customer0937@example.com,F,Bengaluru,Karnataka,2022-05-14,Gold
+938,Customer 0938,customer0938@example.com,Prefer not to say,Hyderabad,Telangana,2024-07-22,Gold
+939,Customer 0939,customer0939@example.com,F,Kolkata,West Bengal,2025-11-07,Gold
+940,Customer 0940,customer0940@example.com,F,Ahmedabad,Gujarat,2024-01-06,Silver
+941,Customer 0941,customer0941@example.com,F,Kolkata,West Bengal,2022-02-09,Silver
+942,Customer 0942,customer0942@example.com,Prefer not to say,Bengaluru,Karnataka,2023-03-09,Standard
+943,Customer 0943,customer0943@example.com,F,Kochi,Kerala,2024-10-30,Standard
+944,Customer 0944,customer0944@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-12-27,Standard
+945,Customer 0945,customer0945@example.com,M,Kolkata,West Bengal,2025-08-04,Standard
+946,Customer 0946,customer0946@example.com,Prefer not to say,Kochi,Kerala,2022-04-09,Standard
+947,Customer 0947,customer0947@example.com,Prefer not to say,Mumbai,Maharashtra,2022-04-09,Standard
+948,Customer 0948,customer0948@example.com,M,Kolkata,West Bengal,2024-06-28,Standard
+949,Customer 0949,customer0949@example.com,M,Jaipur,Rajasthan,2023-06-02,Silver
+950,Customer 0950,customer0950@example.com,Prefer not to say,Delhi,Delhi,2025-11-24,Standard
+951,Customer 0951,customer0951@example.com,Prefer not to say,Hyderabad,Telangana,2024-05-11,Standard
+952,Customer 0952,customer0952@example.com,Prefer not to say,Jaipur,Rajasthan,2023-07-07,Silver
+953,Customer 0953,customer0953@example.com,Prefer not to say,Kolkata,West Bengal,2022-08-03,Standard
+954,Customer 0954,customer0954@example.com,F,Hyderabad,Telangana,2022-08-22,Platinum
+955,Customer 0955,customer0955@example.com,F,Delhi,Delhi,2025-06-01,Gold
+956,Customer 0956,customer0956@example.com,M,Jaipur,Rajasthan,2023-02-18,Platinum
+957,Customer 0957,customer0957@example.com,F,Hyderabad,Telangana,2022-11-25,Platinum
+958,Customer 0958,customer0958@example.com,M,Delhi,Delhi,2025-11-10,Gold
+959,Customer 0959,customer0959@example.com,F,Delhi,Delhi,2022-01-06,Standard
+960,Customer 0960,customer0960@example.com,Prefer not to say,Pune,Maharashtra,2025-03-21,Platinum
+961,Customer 0961,customer0961@example.com,Prefer not to say,Bengaluru,Karnataka,2022-07-04,Standard
+962,Customer 0962,customer0962@example.com,Prefer not to say,Pune,Maharashtra,2023-06-09,Silver
+963,Customer 0963,customer0963@example.com,M,Ahmedabad,Gujarat,2023-08-30,Platinum
+964,Customer 0964,customer0964@example.com,F,Mumbai,Maharashtra,2022-07-24,Standard
+965,Customer 0965,customer0965@example.com,Prefer not to say,Hyderabad,Telangana,2024-01-08,Gold
+966,Customer 0966,customer0966@example.com,F,Kolkata,West Bengal,2022-08-26,Standard
+967,Customer 0967,customer0967@example.com,Prefer not to say,Mumbai,Maharashtra,2022-10-11,Silver
+968,Customer 0968,customer0968@example.com,M,Chennai,Tamil Nadu,2024-01-03,Gold
+969,Customer 0969,customer0969@example.com,M,Pune,Maharashtra,2024-02-03,Silver
+970,Customer 0970,customer0970@example.com,M,Pune,Maharashtra,2024-03-31,Platinum
+971,Customer 0971,customer0971@example.com,Prefer not to say,Hyderabad,Telangana,2024-02-29,Platinum
+972,Customer 0972,customer0972@example.com,F,Kolkata,West Bengal,2025-08-21,Standard
+973,Customer 0973,customer0973@example.com,Prefer not to say,Bengaluru,Karnataka,2025-11-26,Standard
+974,Customer 0974,customer0974@example.com,M,Bengaluru,Karnataka,2022-08-01,Platinum
+975,Customer 0975,customer0975@example.com,M,Kochi,Kerala,2025-10-21,Silver
+976,Customer 0976,customer0976@example.com,M,Kochi,Kerala,2024-02-17,Standard
+977,Customer 0977,customer0977@example.com,M,Bengaluru,Karnataka,2024-09-16,Standard
+978,Customer 0978,customer0978@example.com,F,Kolkata,West Bengal,2024-06-21,Standard
+979,Customer 0979,customer0979@example.com,M,Hyderabad,Telangana,2025-09-03,Standard
+980,Customer 0980,customer0980@example.com,Prefer not to say,Jaipur,Rajasthan,2025-03-26,Silver
+981,Customer 0981,customer0981@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-11-29,Standard
+982,Customer 0982,customer0982@example.com,Prefer not to say,Kolkata,West Bengal,2025-09-17,Silver
+983,Customer 0983,customer0983@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-12-10,Platinum
+984,Customer 0984,customer0984@example.com,Prefer not to say,Bengaluru,Karnataka,2025-02-17,Standard
+985,Customer 0985,customer0985@example.com,F,Mumbai,Maharashtra,2025-08-10,Platinum
+986,Customer 0986,customer0986@example.com,F,Ahmedabad,Gujarat,2022-12-05,Platinum
+987,Customer 0987,customer0987@example.com,M,Chennai,Tamil Nadu,2023-05-09,Gold
+988,Customer 0988,customer0988@example.com,F,Mumbai,Maharashtra,2024-11-04,Platinum
+989,Customer 0989,customer0989@example.com,F,Kolkata,West Bengal,2023-04-27,Platinum
+990,Customer 0990,customer0990@example.com,M,Ahmedabad,Gujarat,2025-03-19,Standard
+991,Customer 0991,customer0991@example.com,M,Ahmedabad,Gujarat,2024-07-04,Standard
+992,Customer 0992,customer0992@example.com,F,Ahmedabad,Gujarat,2025-08-31,Standard
+993,Customer 0993,customer0993@example.com,F,Kolkata,West Bengal,2024-04-24,Standard
+994,Customer 0994,customer0994@example.com,Prefer not to say,Pune,Maharashtra,2025-05-22,Gold
+995,Customer 0995,customer0995@example.com,F,Jaipur,Rajasthan,2025-02-25,Platinum
+996,Customer 0996,customer0996@example.com,F,Chennai,Tamil Nadu,2024-01-15,Silver
+997,Customer 0997,customer0997@example.com,Prefer not to say,Ahmedabad,Gujarat,2023-11-11,Platinum
+998,Customer 0998,customer0998@example.com,F,Chennai,Tamil Nadu,2024-07-15,Standard
+999,Customer 0999,customer0999@example.com,M,Delhi,Delhi,2022-01-05,Gold
+1000,Customer 1000,customer1000@example.com,Prefer not to say,Hyderabad,Telangana,2025-01-26,Gold
+1001,Customer 1001,customer1001@example.com,F,Pune,Maharashtra,2022-04-04,Platinum
+1002,Customer 1002,customer1002@example.com,F,Bengaluru,Karnataka,2024-04-18,Gold
+1003,Customer 1003,customer1003@example.com,F,Kochi,Kerala,2023-02-06,Standard
+1004,Customer 1004,customer1004@example.com,M,Kolkata,West Bengal,2023-03-18,Silver
+1005,Customer 1005,customer1005@example.com,M,Chennai,Tamil Nadu,2022-08-09,Standard
+1006,Customer 1006,customer1006@example.com,M,Kochi,Kerala,2022-09-10,Platinum
+1007,Customer 1007,customer1007@example.com,F,Kochi,Kerala,2024-10-29,Platinum
+1008,Customer 1008,customer1008@example.com,Prefer not to say,Mumbai,Maharashtra,2024-12-22,Standard
+1009,Customer 1009,customer1009@example.com,Prefer not to say,Jaipur,Rajasthan,2024-06-05,Platinum
+1010,Customer 1010,customer1010@example.com,Prefer not to say,Jaipur,Rajasthan,2022-12-29,Silver
+1011,Customer 1011,customer1011@example.com,M,Bengaluru,Karnataka,2022-08-01,Gold
+1012,Customer 1012,customer1012@example.com,M,Jaipur,Rajasthan,2024-02-27,Silver
+1013,Customer 1013,customer1013@example.com,M,Hyderabad,Telangana,2024-03-25,Gold
+1014,Customer 1014,customer1014@example.com,F,Ahmedabad,Gujarat,2022-10-01,Platinum
+1015,Customer 1015,customer1015@example.com,Prefer not to say,Kochi,Kerala,2025-12-04,Gold
+1016,Customer 1016,customer1016@example.com,Prefer not to say,Jaipur,Rajasthan,2023-10-05,Silver
+1017,Customer 1017,customer1017@example.com,Prefer not to say,Delhi,Delhi,2023-03-06,Gold
+1018,Customer 1018,customer1018@example.com,F,Chennai,Tamil Nadu,2025-10-09,Silver
+1019,Customer 1019,customer1019@example.com,Prefer not to say,Jaipur,Rajasthan,2025-01-16,Gold
+1020,Customer 1020,customer1020@example.com,Prefer not to say,Pune,Maharashtra,2023-12-23,Platinum
+1021,Customer 1021,customer1021@example.com,Prefer not to say,Kochi,Kerala,2025-03-14,Platinum
+1022,Customer 1022,customer1022@example.com,M,Jaipur,Rajasthan,2023-08-09,Standard
+1023,Customer 1023,customer1023@example.com,F,Jaipur,Rajasthan,2022-08-07,Platinum
+1024,Customer 1024,customer1024@example.com,Prefer not to say,Bengaluru,Karnataka,2022-04-19,Standard
+1025,Customer 1025,customer1025@example.com,F,Delhi,Delhi,2023-07-01,Gold
+1026,Customer 1026,customer1026@example.com,F,Hyderabad,Telangana,2022-10-27,Gold
+1027,Customer 1027,customer1027@example.com,F,Delhi,Delhi,2025-01-13,Gold
+1028,Customer 1028,customer1028@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-07-29,Silver
+1029,Customer 1029,customer1029@example.com,F,Jaipur,Rajasthan,2024-03-07,Gold
+1030,Customer 1030,customer1030@example.com,M,Mumbai,Maharashtra,2024-02-21,Platinum
+1031,Customer 1031,customer1031@example.com,F,Chennai,Tamil Nadu,2025-02-04,Standard
+1032,Customer 1032,customer1032@example.com,Prefer not to say,Hyderabad,Telangana,2023-02-20,Platinum
+1033,Customer 1033,customer1033@example.com,Prefer not to say,Delhi,Delhi,2025-07-21,Gold
+1034,Customer 1034,customer1034@example.com,Prefer not to say,Kochi,Kerala,2025-01-24,Silver
+1035,Customer 1035,customer1035@example.com,M,Delhi,Delhi,2023-08-26,Silver
+1036,Customer 1036,customer1036@example.com,F,Pune,Maharashtra,2023-01-18,Standard
+1037,Customer 1037,customer1037@example.com,M,Kolkata,West Bengal,2022-03-25,Gold
+1038,Customer 1038,customer1038@example.com,F,Jaipur,Rajasthan,2023-06-26,Silver
+1039,Customer 1039,customer1039@example.com,F,Kochi,Kerala,2023-06-07,Gold
+1040,Customer 1040,customer1040@example.com,F,Ahmedabad,Gujarat,2025-12-24,Standard
+1041,Customer 1041,customer1041@example.com,Prefer not to say,Bengaluru,Karnataka,2023-10-23,Standard
+1042,Customer 1042,customer1042@example.com,M,Kochi,Kerala,2025-09-17,Platinum
+1043,Customer 1043,customer1043@example.com,M,Kochi,Kerala,2025-01-31,Standard
+1044,Customer 1044,customer1044@example.com,F,Chennai,Tamil Nadu,2024-12-12,Silver
+1045,Customer 1045,customer1045@example.com,Prefer not to say,Jaipur,Rajasthan,2022-05-20,Silver
+1046,Customer 1046,customer1046@example.com,Prefer not to say,Kolkata,West Bengal,2025-01-17,Platinum
+1047,Customer 1047,customer1047@example.com,F,Pune,Maharashtra,2023-12-17,Silver
+1048,Customer 1048,customer1048@example.com,M,Chennai,Tamil Nadu,2023-11-10,Gold
+1049,Customer 1049,customer1049@example.com,Prefer not to say,Delhi,Delhi,2025-06-20,Platinum
+1050,Customer 1050,customer1050@example.com,F,Jaipur,Rajasthan,2025-08-22,Standard
+1051,Customer 1051,customer1051@example.com,F,Chennai,Tamil Nadu,2024-07-01,Silver
+1052,Customer 1052,customer1052@example.com,M,Mumbai,Maharashtra,2025-10-29,Platinum
+1053,Customer 1053,customer1053@example.com,M,Pune,Maharashtra,2024-03-01,Gold
+1054,Customer 1054,customer1054@example.com,M,Mumbai,Maharashtra,2024-11-24,Platinum
+1055,Customer 1055,customer1055@example.com,M,Ahmedabad,Gujarat,2022-03-31,Silver
+1056,Customer 1056,customer1056@example.com,F,Chennai,Tamil Nadu,2024-11-18,Standard
+1057,Customer 1057,customer1057@example.com,Prefer not to say,Bengaluru,Karnataka,2025-01-06,Standard
+1058,Customer 1058,customer1058@example.com,Prefer not to say,Pune,Maharashtra,2023-03-08,Silver
+1059,Customer 1059,customer1059@example.com,F,Kolkata,West Bengal,2022-08-01,Platinum
+1060,Customer 1060,customer1060@example.com,F,Pune,Maharashtra,2025-11-06,Standard
+1061,Customer 1061,customer1061@example.com,F,Ahmedabad,Gujarat,2023-11-11,Standard
+1062,Customer 1062,customer1062@example.com,F,Pune,Maharashtra,2022-04-22,Gold
+1063,Customer 1063,customer1063@example.com,Prefer not to say,Jaipur,Rajasthan,2022-05-25,Silver
+1064,Customer 1064,customer1064@example.com,M,Hyderabad,Telangana,2024-04-14,Platinum
+1065,Customer 1065,customer1065@example.com,M,Kolkata,West Bengal,2024-06-05,Standard
+1066,Customer 1066,customer1066@example.com,F,Kolkata,West Bengal,2025-10-10,Standard
+1067,Customer 1067,customer1067@example.com,Prefer not to say,Kochi,Kerala,2022-05-10,Standard
+1068,Customer 1068,customer1068@example.com,Prefer not to say,Pune,Maharashtra,2024-01-03,Standard
+1069,Customer 1069,customer1069@example.com,M,Hyderabad,Telangana,2025-11-05,Standard
+1070,Customer 1070,customer1070@example.com,M,Hyderabad,Telangana,2024-06-15,Platinum
+1071,Customer 1071,customer1071@example.com,F,Mumbai,Maharashtra,2024-08-28,Silver
+1072,Customer 1072,customer1072@example.com,Prefer not to say,Bengaluru,Karnataka,2024-03-11,Gold
+1073,Customer 1073,customer1073@example.com,Prefer not to say,Bengaluru,Karnataka,2023-09-03,Gold
+1074,Customer 1074,customer1074@example.com,Prefer not to say,Mumbai,Maharashtra,2025-02-07,Silver
+1075,Customer 1075,customer1075@example.com,F,Pune,Maharashtra,2022-03-27,Platinum
+1076,Customer 1076,customer1076@example.com,F,Jaipur,Rajasthan,2025-01-26,Gold
+1077,Customer 1077,customer1077@example.com,F,Delhi,Delhi,2023-12-06,Platinum
+1078,Customer 1078,customer1078@example.com,F,Jaipur,Rajasthan,2022-10-19,Silver
+1079,Customer 1079,customer1079@example.com,M,Delhi,Delhi,2025-06-17,Silver
+1080,Customer 1080,customer1080@example.com,Prefer not to say,Pune,Maharashtra,2023-01-07,Standard
+1081,Customer 1081,customer1081@example.com,Prefer not to say,Jaipur,Rajasthan,2024-08-02,Standard
+1082,Customer 1082,customer1082@example.com,F,Hyderabad,Telangana,2025-10-07,Gold
+1083,Customer 1083,customer1083@example.com,Prefer not to say,Pune,Maharashtra,2023-02-09,Platinum
+1084,Customer 1084,customer1084@example.com,F,Chennai,Tamil Nadu,2024-01-02,Silver
+1085,Customer 1085,customer1085@example.com,Prefer not to say,Pune,Maharashtra,2023-08-07,Standard
+1086,Customer 1086,customer1086@example.com,M,Delhi,Delhi,2023-10-13,Platinum
+1087,Customer 1087,customer1087@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-06-16,Gold
+1088,Customer 1088,customer1088@example.com,Prefer not to say,Kochi,Kerala,2022-11-09,Gold
+1089,Customer 1089,customer1089@example.com,F,Chennai,Tamil Nadu,2024-05-27,Standard
+1090,Customer 1090,customer1090@example.com,F,Chennai,Tamil Nadu,2023-05-20,Platinum
+1091,Customer 1091,customer1091@example.com,F,Hyderabad,Telangana,2024-01-07,Gold
+1092,Customer 1092,customer1092@example.com,M,Ahmedabad,Gujarat,2024-08-05,Gold
+1093,Customer 1093,customer1093@example.com,Prefer not to say,Hyderabad,Telangana,2024-09-24,Standard
+1094,Customer 1094,customer1094@example.com,Prefer not to say,Bengaluru,Karnataka,2025-08-15,Standard
+1095,Customer 1095,customer1095@example.com,Prefer not to say,Hyderabad,Telangana,2022-10-14,Silver
+1096,Customer 1096,customer1096@example.com,F,Hyderabad,Telangana,2025-07-07,Standard
+1097,Customer 1097,customer1097@example.com,Prefer not to say,Mumbai,Maharashtra,2024-11-04,Standard
+1098,Customer 1098,customer1098@example.com,M,Kochi,Kerala,2025-03-31,Silver
+1099,Customer 1099,customer1099@example.com,M,Mumbai,Maharashtra,2025-02-03,Platinum
+1100,Customer 1100,customer1100@example.com,M,Bengaluru,Karnataka,2024-01-20,Silver
+1101,Customer 1101,customer1101@example.com,F,Kochi,Kerala,2023-08-19,Platinum
+1102,Customer 1102,customer1102@example.com,F,Jaipur,Rajasthan,2024-11-11,Platinum
+1103,Customer 1103,customer1103@example.com,F,Chennai,Tamil Nadu,2024-10-25,Silver
+1104,Customer 1104,customer1104@example.com,F,Kochi,Kerala,2025-11-02,Silver
+1105,Customer 1105,customer1105@example.com,F,Ahmedabad,Gujarat,2022-11-23,Silver
+1106,Customer 1106,customer1106@example.com,F,Ahmedabad,Gujarat,2024-01-05,Silver
+1107,Customer 1107,customer1107@example.com,F,Ahmedabad,Gujarat,2023-04-20,Gold
+1108,Customer 1108,customer1108@example.com,F,Chennai,Tamil Nadu,2023-04-25,Silver
+1109,Customer 1109,customer1109@example.com,M,Jaipur,Rajasthan,2024-01-10,Platinum
+1110,Customer 1110,customer1110@example.com,F,Ahmedabad,Gujarat,2022-04-06,Gold
+1111,Customer 1111,customer1111@example.com,Prefer not to say,Pune,Maharashtra,2025-12-12,Gold
+1112,Customer 1112,customer1112@example.com,Prefer not to say,Hyderabad,Telangana,2025-03-31,Silver
+1113,Customer 1113,customer1113@example.com,M,Kolkata,West Bengal,2025-08-31,Gold
+1114,Customer 1114,customer1114@example.com,F,Kochi,Kerala,2025-08-31,Gold
+1115,Customer 1115,customer1115@example.com,Prefer not to say,Kolkata,West Bengal,2023-04-02,Platinum
+1116,Customer 1116,customer1116@example.com,M,Chennai,Tamil Nadu,2023-12-08,Platinum
+1117,Customer 1117,customer1117@example.com,Prefer not to say,Kochi,Kerala,2022-01-14,Silver
+1118,Customer 1118,customer1118@example.com,F,Ahmedabad,Gujarat,2022-12-06,Standard
+1119,Customer 1119,customer1119@example.com,M,Jaipur,Rajasthan,2025-08-10,Silver
+1120,Customer 1120,customer1120@example.com,F,Bengaluru,Karnataka,2023-01-18,Gold
+1121,Customer 1121,customer1121@example.com,Prefer not to say,Kochi,Kerala,2022-08-31,Silver
+1122,Customer 1122,customer1122@example.com,Prefer not to say,Kolkata,West Bengal,2023-11-08,Standard
+1123,Customer 1123,customer1123@example.com,M,Ahmedabad,Gujarat,2025-10-14,Platinum
+1124,Customer 1124,customer1124@example.com,F,Delhi,Delhi,2025-04-24,Platinum
+1125,Customer 1125,customer1125@example.com,F,Mumbai,Maharashtra,2023-05-15,Silver
+1126,Customer 1126,customer1126@example.com,F,Kochi,Kerala,2025-04-28,Silver
+1127,Customer 1127,customer1127@example.com,Prefer not to say,Jaipur,Rajasthan,2022-03-22,Silver
+1128,Customer 1128,customer1128@example.com,M,Mumbai,Maharashtra,2022-12-07,Silver
+1129,Customer 1129,customer1129@example.com,Prefer not to say,Jaipur,Rajasthan,2024-04-10,Standard
+1130,Customer 1130,customer1130@example.com,F,Hyderabad,Telangana,2022-06-25,Platinum
+1131,Customer 1131,customer1131@example.com,M,Kochi,Kerala,2024-08-23,Silver
+1132,Customer 1132,customer1132@example.com,Prefer not to say,Delhi,Delhi,2024-04-21,Silver
+1133,Customer 1133,customer1133@example.com,Prefer not to say,Kochi,Kerala,2023-01-08,Gold
+1134,Customer 1134,customer1134@example.com,M,Bengaluru,Karnataka,2025-11-05,Platinum
+1135,Customer 1135,customer1135@example.com,F,Kochi,Kerala,2025-04-24,Silver
+1136,Customer 1136,customer1136@example.com,F,Kolkata,West Bengal,2024-02-29,Standard
+1137,Customer 1137,customer1137@example.com,Prefer not to say,Mumbai,Maharashtra,2023-02-19,Platinum
+1138,Customer 1138,customer1138@example.com,F,Bengaluru,Karnataka,2025-05-25,Silver
+1139,Customer 1139,customer1139@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-06-13,Standard
+1140,Customer 1140,customer1140@example.com,F,Jaipur,Rajasthan,2024-10-27,Standard
+1141,Customer 1141,customer1141@example.com,F,Ahmedabad,Gujarat,2025-09-12,Standard
+1142,Customer 1142,customer1142@example.com,M,Kolkata,West Bengal,2024-12-05,Gold
+1143,Customer 1143,customer1143@example.com,Prefer not to say,Mumbai,Maharashtra,2025-11-29,Platinum
+1144,Customer 1144,customer1144@example.com,M,Delhi,Delhi,2024-09-14,Gold
+1145,Customer 1145,customer1145@example.com,Prefer not to say,Kochi,Kerala,2025-11-27,Standard
+1146,Customer 1146,customer1146@example.com,M,Kolkata,West Bengal,2022-10-02,Platinum
+1147,Customer 1147,customer1147@example.com,M,Delhi,Delhi,2022-06-21,Platinum
+1148,Customer 1148,customer1148@example.com,F,Hyderabad,Telangana,2023-01-23,Standard
+1149,Customer 1149,customer1149@example.com,F,Kochi,Kerala,2024-12-06,Standard
+1150,Customer 1150,customer1150@example.com,F,Kolkata,West Bengal,2025-09-02,Gold
+1151,Customer 1151,customer1151@example.com,F,Kolkata,West Bengal,2024-01-12,Silver
+1152,Customer 1152,customer1152@example.com,Prefer not to say,Kolkata,West Bengal,2025-08-27,Gold
+1153,Customer 1153,customer1153@example.com,M,Hyderabad,Telangana,2025-01-02,Gold
+1154,Customer 1154,customer1154@example.com,Prefer not to say,Kochi,Kerala,2023-07-19,Platinum
+1155,Customer 1155,customer1155@example.com,Prefer not to say,Delhi,Delhi,2024-04-26,Platinum
+1156,Customer 1156,customer1156@example.com,Prefer not to say,Bengaluru,Karnataka,2024-01-29,Platinum
+1157,Customer 1157,customer1157@example.com,Prefer not to say,Hyderabad,Telangana,2023-09-21,Gold
+1158,Customer 1158,customer1158@example.com,Prefer not to say,Kolkata,West Bengal,2022-10-10,Standard
+1159,Customer 1159,customer1159@example.com,Prefer not to say,Delhi,Delhi,2024-07-03,Silver
+1160,Customer 1160,customer1160@example.com,Prefer not to say,Pune,Maharashtra,2023-03-16,Platinum
+1161,Customer 1161,customer1161@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-02-01,Standard
+1162,Customer 1162,customer1162@example.com,Prefer not to say,Bengaluru,Karnataka,2024-03-07,Standard
+1163,Customer 1163,customer1163@example.com,M,Pune,Maharashtra,2022-10-25,Platinum
+1164,Customer 1164,customer1164@example.com,M,Pune,Maharashtra,2022-05-12,Silver
+1165,Customer 1165,customer1165@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-06-13,Standard
+1166,Customer 1166,customer1166@example.com,Prefer not to say,Kolkata,West Bengal,2024-03-31,Gold
+1167,Customer 1167,customer1167@example.com,F,Kochi,Kerala,2022-04-28,Platinum
+1168,Customer 1168,customer1168@example.com,F,Ahmedabad,Gujarat,2022-01-22,Gold
+1169,Customer 1169,customer1169@example.com,Prefer not to say,Delhi,Delhi,2022-03-10,Silver
+1170,Customer 1170,customer1170@example.com,Prefer not to say,Kochi,Kerala,2022-12-14,Standard
+1171,Customer 1171,customer1171@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-05-05,Standard
+1172,Customer 1172,customer1172@example.com,M,Bengaluru,Karnataka,2022-06-27,Platinum
+1173,Customer 1173,customer1173@example.com,M,Chennai,Tamil Nadu,2025-10-03,Platinum
+1174,Customer 1174,customer1174@example.com,Prefer not to say,Kochi,Kerala,2023-02-15,Standard
+1175,Customer 1175,customer1175@example.com,Prefer not to say,Pune,Maharashtra,2022-07-04,Gold
+1176,Customer 1176,customer1176@example.com,M,Jaipur,Rajasthan,2025-04-08,Gold
+1177,Customer 1177,customer1177@example.com,Prefer not to say,Hyderabad,Telangana,2023-04-09,Silver
+1178,Customer 1178,customer1178@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-04-07,Standard
+1179,Customer 1179,customer1179@example.com,M,Hyderabad,Telangana,2022-12-25,Standard
+1180,Customer 1180,customer1180@example.com,Prefer not to say,Jaipur,Rajasthan,2022-05-29,Gold
+1181,Customer 1181,customer1181@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-08-28,Gold
+1182,Customer 1182,customer1182@example.com,M,Jaipur,Rajasthan,2025-03-23,Platinum
+1183,Customer 1183,customer1183@example.com,M,Kolkata,West Bengal,2025-02-27,Silver
+1184,Customer 1184,customer1184@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-07-28,Platinum
+1185,Customer 1185,customer1185@example.com,M,Kochi,Kerala,2022-02-26,Standard
+1186,Customer 1186,customer1186@example.com,M,Hyderabad,Telangana,2022-05-19,Silver
+1187,Customer 1187,customer1187@example.com,M,Delhi,Delhi,2023-10-09,Gold
+1188,Customer 1188,customer1188@example.com,F,Jaipur,Rajasthan,2025-01-02,Gold
+1189,Customer 1189,customer1189@example.com,F,Delhi,Delhi,2023-08-12,Platinum
+1190,Customer 1190,customer1190@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-06-05,Silver
+1191,Customer 1191,customer1191@example.com,M,Ahmedabad,Gujarat,2023-10-05,Silver
+1192,Customer 1192,customer1192@example.com,F,Kochi,Kerala,2023-07-06,Silver
+1193,Customer 1193,customer1193@example.com,F,Ahmedabad,Gujarat,2023-02-13,Silver
+1194,Customer 1194,customer1194@example.com,F,Hyderabad,Telangana,2023-02-28,Silver
+1195,Customer 1195,customer1195@example.com,M,Delhi,Delhi,2025-06-20,Silver
+1196,Customer 1196,customer1196@example.com,F,Pune,Maharashtra,2022-09-03,Platinum
+1197,Customer 1197,customer1197@example.com,Prefer not to say,Kochi,Kerala,2022-01-14,Standard
+1198,Customer 1198,customer1198@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-01-31,Gold
+1199,Customer 1199,customer1199@example.com,M,Ahmedabad,Gujarat,2025-03-22,Platinum
+1200,Customer 1200,customer1200@example.com,M,Bengaluru,Karnataka,2024-11-12,Platinum
+1201,Customer 1201,customer1201@example.com,F,Delhi,Delhi,2025-03-27,Standard
+1202,Customer 1202,customer1202@example.com,M,Jaipur,Rajasthan,2024-05-16,Standard
+1203,Customer 1203,customer1203@example.com,M,Jaipur,Rajasthan,2023-12-13,Silver
+1204,Customer 1204,customer1204@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-09-04,Platinum
+1205,Customer 1205,customer1205@example.com,F,Chennai,Tamil Nadu,2025-11-12,Standard
+1206,Customer 1206,customer1206@example.com,Prefer not to say,Delhi,Delhi,2024-02-17,Standard
+1207,Customer 1207,customer1207@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-01-11,Gold
+1208,Customer 1208,customer1208@example.com,M,Bengaluru,Karnataka,2025-01-28,Silver
+1209,Customer 1209,customer1209@example.com,Prefer not to say,Hyderabad,Telangana,2024-08-23,Gold
+1210,Customer 1210,customer1210@example.com,M,Chennai,Tamil Nadu,2023-01-12,Platinum
+1211,Customer 1211,customer1211@example.com,Prefer not to say,Delhi,Delhi,2024-05-08,Gold
+1212,Customer 1212,customer1212@example.com,M,Chennai,Tamil Nadu,2024-03-31,Platinum
+1213,Customer 1213,customer1213@example.com,F,Bengaluru,Karnataka,2025-03-16,Silver
+1214,Customer 1214,customer1214@example.com,F,Pune,Maharashtra,2023-07-07,Platinum
+1215,Customer 1215,customer1215@example.com,F,Kolkata,West Bengal,2023-02-06,Silver
+1216,Customer 1216,customer1216@example.com,F,Ahmedabad,Gujarat,2022-01-20,Platinum
+1217,Customer 1217,customer1217@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-10-03,Gold
+1218,Customer 1218,customer1218@example.com,M,Ahmedabad,Gujarat,2023-09-07,Standard
+1219,Customer 1219,customer1219@example.com,Prefer not to say,Kolkata,West Bengal,2022-07-22,Silver
+1220,Customer 1220,customer1220@example.com,M,Mumbai,Maharashtra,2023-03-18,Platinum
+1221,Customer 1221,customer1221@example.com,Prefer not to say,Pune,Maharashtra,2024-07-10,Gold
+1222,Customer 1222,customer1222@example.com,M,Hyderabad,Telangana,2024-01-10,Gold
+1223,Customer 1223,customer1223@example.com,M,Chennai,Tamil Nadu,2022-02-10,Standard
+1224,Customer 1224,customer1224@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-10-23,Silver
+1225,Customer 1225,customer1225@example.com,Prefer not to say,Kochi,Kerala,2025-03-25,Silver
+1226,Customer 1226,customer1226@example.com,M,Hyderabad,Telangana,2023-12-29,Platinum
+1227,Customer 1227,customer1227@example.com,M,Ahmedabad,Gujarat,2022-06-10,Gold
+1228,Customer 1228,customer1228@example.com,F,Ahmedabad,Gujarat,2025-07-17,Silver
+1229,Customer 1229,customer1229@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-05-13,Platinum
+1230,Customer 1230,customer1230@example.com,F,Pune,Maharashtra,2022-06-12,Gold
+1231,Customer 1231,customer1231@example.com,M,Delhi,Delhi,2023-10-05,Gold
+1232,Customer 1232,customer1232@example.com,Prefer not to say,Hyderabad,Telangana,2025-05-24,Platinum
+1233,Customer 1233,customer1233@example.com,M,Hyderabad,Telangana,2024-06-30,Platinum
+1234,Customer 1234,customer1234@example.com,F,Kolkata,West Bengal,2022-12-09,Standard
+1235,Customer 1235,customer1235@example.com,Prefer not to say,Bengaluru,Karnataka,2023-04-26,Gold
+1236,Customer 1236,customer1236@example.com,F,Pune,Maharashtra,2023-03-08,Platinum
+1237,Customer 1237,customer1237@example.com,F,Pune,Maharashtra,2022-07-15,Platinum
+1238,Customer 1238,customer1238@example.com,F,Jaipur,Rajasthan,2022-04-21,Platinum
+1239,Customer 1239,customer1239@example.com,F,Jaipur,Rajasthan,2022-06-20,Gold
+1240,Customer 1240,customer1240@example.com,F,Kochi,Kerala,2022-11-15,Platinum
+1241,Customer 1241,customer1241@example.com,F,Hyderabad,Telangana,2023-04-15,Gold
+1242,Customer 1242,customer1242@example.com,F,Ahmedabad,Gujarat,2025-07-07,Silver
+1243,Customer 1243,customer1243@example.com,F,Jaipur,Rajasthan,2022-12-16,Standard
+1244,Customer 1244,customer1244@example.com,M,Chennai,Tamil Nadu,2023-10-29,Platinum
+1245,Customer 1245,customer1245@example.com,Prefer not to say,Jaipur,Rajasthan,2023-07-12,Platinum
+1246,Customer 1246,customer1246@example.com,Prefer not to say,Bengaluru,Karnataka,2025-11-29,Silver
+1247,Customer 1247,customer1247@example.com,M,Kochi,Kerala,2025-05-08,Platinum
+1248,Customer 1248,customer1248@example.com,Prefer not to say,Jaipur,Rajasthan,2025-08-03,Gold
+1249,Customer 1249,customer1249@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-09-13,Silver
+1250,Customer 1250,customer1250@example.com,M,Pune,Maharashtra,2024-06-23,Gold
+1251,Customer 1251,customer1251@example.com,F,Kolkata,West Bengal,2023-06-17,Gold
+1252,Customer 1252,customer1252@example.com,Prefer not to say,Mumbai,Maharashtra,2022-01-01,Silver
+1253,Customer 1253,customer1253@example.com,M,Chennai,Tamil Nadu,2023-08-11,Standard
+1254,Customer 1254,customer1254@example.com,M,Ahmedabad,Gujarat,2024-09-04,Standard
+1255,Customer 1255,customer1255@example.com,Prefer not to say,Kolkata,West Bengal,2023-08-23,Silver
+1256,Customer 1256,customer1256@example.com,M,Mumbai,Maharashtra,2025-01-27,Silver
+1257,Customer 1257,customer1257@example.com,M,Kolkata,West Bengal,2025-02-22,Platinum
+1258,Customer 1258,customer1258@example.com,Prefer not to say,Delhi,Delhi,2022-12-01,Platinum
+1259,Customer 1259,customer1259@example.com,M,Kolkata,West Bengal,2023-03-28,Standard
+1260,Customer 1260,customer1260@example.com,F,Kolkata,West Bengal,2025-07-04,Gold
+1261,Customer 1261,customer1261@example.com,Prefer not to say,Hyderabad,Telangana,2025-08-21,Gold
+1262,Customer 1262,customer1262@example.com,F,Kolkata,West Bengal,2023-01-21,Silver
+1263,Customer 1263,customer1263@example.com,F,Bengaluru,Karnataka,2023-08-17,Platinum
+1264,Customer 1264,customer1264@example.com,M,Kochi,Kerala,2024-07-16,Platinum
+1265,Customer 1265,customer1265@example.com,F,Delhi,Delhi,2023-10-19,Silver
+1266,Customer 1266,customer1266@example.com,F,Mumbai,Maharashtra,2024-12-31,Silver
+1267,Customer 1267,customer1267@example.com,M,Pune,Maharashtra,2023-08-01,Silver
+1268,Customer 1268,customer1268@example.com,F,Ahmedabad,Gujarat,2022-01-17,Standard
+1269,Customer 1269,customer1269@example.com,M,Bengaluru,Karnataka,2022-01-31,Silver
+1270,Customer 1270,customer1270@example.com,M,Chennai,Tamil Nadu,2024-05-10,Platinum
+1271,Customer 1271,customer1271@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-08-07,Standard
+1272,Customer 1272,customer1272@example.com,F,Chennai,Tamil Nadu,2022-06-14,Standard
+1273,Customer 1273,customer1273@example.com,F,Hyderabad,Telangana,2024-03-14,Platinum
+1274,Customer 1274,customer1274@example.com,M,Bengaluru,Karnataka,2023-01-29,Platinum
+1275,Customer 1275,customer1275@example.com,Prefer not to say,Mumbai,Maharashtra,2022-09-07,Silver
+1276,Customer 1276,customer1276@example.com,F,Kolkata,West Bengal,2024-06-26,Standard
+1277,Customer 1277,customer1277@example.com,Prefer not to say,Delhi,Delhi,2024-08-01,Standard
+1278,Customer 1278,customer1278@example.com,F,Jaipur,Rajasthan,2025-09-25,Platinum
+1279,Customer 1279,customer1279@example.com,M,Kolkata,West Bengal,2025-10-27,Gold
+1280,Customer 1280,customer1280@example.com,Prefer not to say,Bengaluru,Karnataka,2025-07-12,Standard
+1281,Customer 1281,customer1281@example.com,F,Jaipur,Rajasthan,2024-12-02,Gold
+1282,Customer 1282,customer1282@example.com,M,Ahmedabad,Gujarat,2025-07-31,Silver
+1283,Customer 1283,customer1283@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-04-17,Silver
+1284,Customer 1284,customer1284@example.com,Prefer not to say,Pune,Maharashtra,2023-04-29,Platinum
+1285,Customer 1285,customer1285@example.com,F,Chennai,Tamil Nadu,2022-01-31,Gold
+1286,Customer 1286,customer1286@example.com,M,Kochi,Kerala,2022-09-03,Silver
+1287,Customer 1287,customer1287@example.com,Prefer not to say,Mumbai,Maharashtra,2022-03-28,Platinum
+1288,Customer 1288,customer1288@example.com,M,Kochi,Kerala,2022-11-14,Standard
+1289,Customer 1289,customer1289@example.com,M,Delhi,Delhi,2022-11-19,Standard
+1290,Customer 1290,customer1290@example.com,Prefer not to say,Kochi,Kerala,2023-11-25,Standard
+1291,Customer 1291,customer1291@example.com,Prefer not to say,Mumbai,Maharashtra,2023-12-30,Silver
+1292,Customer 1292,customer1292@example.com,F,Jaipur,Rajasthan,2022-08-08,Platinum
+1293,Customer 1293,customer1293@example.com,Prefer not to say,Delhi,Delhi,2023-10-11,Gold
+1294,Customer 1294,customer1294@example.com,F,Ahmedabad,Gujarat,2023-01-31,Platinum
+1295,Customer 1295,customer1295@example.com,M,Chennai,Tamil Nadu,2022-10-03,Standard
+1296,Customer 1296,customer1296@example.com,M,Ahmedabad,Gujarat,2025-12-18,Gold
+1297,Customer 1297,customer1297@example.com,M,Jaipur,Rajasthan,2025-11-28,Silver
+1298,Customer 1298,customer1298@example.com,Prefer not to say,Kochi,Kerala,2023-01-18,Gold
+1299,Customer 1299,customer1299@example.com,M,Chennai,Tamil Nadu,2024-08-17,Silver
+1300,Customer 1300,customer1300@example.com,F,Pune,Maharashtra,2024-12-23,Platinum
+1301,Customer 1301,customer1301@example.com,Prefer not to say,Hyderabad,Telangana,2023-06-24,Gold
+1302,Customer 1302,customer1302@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-01-02,Platinum
+1303,Customer 1303,customer1303@example.com,Prefer not to say,Bengaluru,Karnataka,2022-02-08,Gold
+1304,Customer 1304,customer1304@example.com,M,Kochi,Kerala,2023-05-05,Standard
+1305,Customer 1305,customer1305@example.com,F,Jaipur,Rajasthan,2024-03-04,Platinum
+1306,Customer 1306,customer1306@example.com,Prefer not to say,Jaipur,Rajasthan,2022-11-12,Gold
+1307,Customer 1307,customer1307@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-04-19,Gold
+1308,Customer 1308,customer1308@example.com,Prefer not to say,Pune,Maharashtra,2022-07-17,Standard
+1309,Customer 1309,customer1309@example.com,F,Mumbai,Maharashtra,2022-09-23,Standard
+1310,Customer 1310,customer1310@example.com,M,Delhi,Delhi,2022-08-08,Silver
+1311,Customer 1311,customer1311@example.com,Prefer not to say,Pune,Maharashtra,2022-03-07,Platinum
+1312,Customer 1312,customer1312@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-12-12,Gold
+1313,Customer 1313,customer1313@example.com,F,Mumbai,Maharashtra,2024-01-21,Standard
+1314,Customer 1314,customer1314@example.com,Prefer not to say,Mumbai,Maharashtra,2023-03-04,Platinum
+1315,Customer 1315,customer1315@example.com,Prefer not to say,Pune,Maharashtra,2024-08-16,Standard
+1316,Customer 1316,customer1316@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-02-16,Platinum
+1317,Customer 1317,customer1317@example.com,F,Chennai,Tamil Nadu,2025-12-21,Gold
+1318,Customer 1318,customer1318@example.com,Prefer not to say,Jaipur,Rajasthan,2022-03-25,Standard
+1319,Customer 1319,customer1319@example.com,F,Hyderabad,Telangana,2022-06-09,Standard
+1320,Customer 1320,customer1320@example.com,Prefer not to say,Pune,Maharashtra,2023-04-19,Platinum
+1321,Customer 1321,customer1321@example.com,Prefer not to say,Delhi,Delhi,2023-01-31,Silver
+1322,Customer 1322,customer1322@example.com,F,Kochi,Kerala,2025-07-04,Platinum
+1323,Customer 1323,customer1323@example.com,Prefer not to say,Pune,Maharashtra,2025-07-31,Gold
+1324,Customer 1324,customer1324@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-12-09,Platinum
+1325,Customer 1325,customer1325@example.com,F,Pune,Maharashtra,2022-12-08,Platinum
+1326,Customer 1326,customer1326@example.com,Prefer not to say,Jaipur,Rajasthan,2023-11-23,Silver
+1327,Customer 1327,customer1327@example.com,M,Jaipur,Rajasthan,2025-05-13,Gold
+1328,Customer 1328,customer1328@example.com,M,Chennai,Tamil Nadu,2025-01-31,Gold
+1329,Customer 1329,customer1329@example.com,M,Kolkata,West Bengal,2025-07-20,Gold
+1330,Customer 1330,customer1330@example.com,Prefer not to say,Kochi,Kerala,2023-05-08,Silver
+1331,Customer 1331,customer1331@example.com,Prefer not to say,Kolkata,West Bengal,2025-01-31,Gold
+1332,Customer 1332,customer1332@example.com,M,Chennai,Tamil Nadu,2024-07-15,Platinum
+1333,Customer 1333,customer1333@example.com,M,Mumbai,Maharashtra,2022-03-12,Standard
+1334,Customer 1334,customer1334@example.com,M,Jaipur,Rajasthan,2022-10-04,Standard
+1335,Customer 1335,customer1335@example.com,F,Hyderabad,Telangana,2023-03-31,Gold
+1336,Customer 1336,customer1336@example.com,M,Mumbai,Maharashtra,2025-11-13,Silver
+1337,Customer 1337,customer1337@example.com,M,Pune,Maharashtra,2022-03-19,Gold
+1338,Customer 1338,customer1338@example.com,M,Bengaluru,Karnataka,2022-10-11,Gold
+1339,Customer 1339,customer1339@example.com,F,Kochi,Kerala,2023-05-27,Gold
+1340,Customer 1340,customer1340@example.com,Prefer not to say,Hyderabad,Telangana,2022-07-08,Platinum
+1341,Customer 1341,customer1341@example.com,Prefer not to say,Kochi,Kerala,2023-03-22,Standard
+1342,Customer 1342,customer1342@example.com,F,Chennai,Tamil Nadu,2024-09-15,Platinum
+1343,Customer 1343,customer1343@example.com,Prefer not to say,Kochi,Kerala,2022-07-15,Gold
+1344,Customer 1344,customer1344@example.com,M,Mumbai,Maharashtra,2025-03-26,Standard
+1345,Customer 1345,customer1345@example.com,M,Mumbai,Maharashtra,2023-11-16,Platinum
+1346,Customer 1346,customer1346@example.com,F,Kolkata,West Bengal,2022-09-04,Standard
+1347,Customer 1347,customer1347@example.com,M,Kolkata,West Bengal,2022-04-21,Standard
+1348,Customer 1348,customer1348@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-01-10,Silver
+1349,Customer 1349,customer1349@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-10-25,Silver
+1350,Customer 1350,customer1350@example.com,Prefer not to say,Bengaluru,Karnataka,2022-04-14,Platinum
+1351,Customer 1351,customer1351@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-05-03,Standard
+1352,Customer 1352,customer1352@example.com,M,Delhi,Delhi,2024-06-03,Platinum
+1353,Customer 1353,customer1353@example.com,M,Bengaluru,Karnataka,2022-09-28,Standard
+1354,Customer 1354,customer1354@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-03-16,Standard
+1355,Customer 1355,customer1355@example.com,M,Jaipur,Rajasthan,2024-03-28,Standard
+1356,Customer 1356,customer1356@example.com,M,Kolkata,West Bengal,2024-10-24,Silver
+1357,Customer 1357,customer1357@example.com,Prefer not to say,Bengaluru,Karnataka,2024-09-11,Silver
+1358,Customer 1358,customer1358@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-03-20,Silver
+1359,Customer 1359,customer1359@example.com,Prefer not to say,Jaipur,Rajasthan,2025-06-15,Silver
+1360,Customer 1360,customer1360@example.com,M,Delhi,Delhi,2022-05-27,Platinum
+1361,Customer 1361,customer1361@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-11-03,Standard
+1362,Customer 1362,customer1362@example.com,M,Pune,Maharashtra,2025-10-07,Platinum
+1363,Customer 1363,customer1363@example.com,F,Chennai,Tamil Nadu,2023-12-15,Gold
+1364,Customer 1364,customer1364@example.com,Prefer not to say,Chennai,Tamil Nadu,2025-05-01,Standard
+1365,Customer 1365,customer1365@example.com,M,Hyderabad,Telangana,2022-12-13,Platinum
+1366,Customer 1366,customer1366@example.com,M,Kochi,Kerala,2022-10-26,Standard
+1367,Customer 1367,customer1367@example.com,Prefer not to say,Delhi,Delhi,2023-02-13,Gold
+1368,Customer 1368,customer1368@example.com,F,Bengaluru,Karnataka,2022-06-25,Standard
+1369,Customer 1369,customer1369@example.com,F,Delhi,Delhi,2025-06-25,Gold
+1370,Customer 1370,customer1370@example.com,Prefer not to say,Mumbai,Maharashtra,2023-12-05,Standard
+1371,Customer 1371,customer1371@example.com,M,Hyderabad,Telangana,2024-07-10,Standard
+1372,Customer 1372,customer1372@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-03-05,Silver
+1373,Customer 1373,customer1373@example.com,Prefer not to say,Delhi,Delhi,2025-01-24,Gold
+1374,Customer 1374,customer1374@example.com,Prefer not to say,Jaipur,Rajasthan,2024-09-16,Silver
+1375,Customer 1375,customer1375@example.com,Prefer not to say,Mumbai,Maharashtra,2024-02-11,Standard
+1376,Customer 1376,customer1376@example.com,F,Hyderabad,Telangana,2022-12-15,Gold
+1377,Customer 1377,customer1377@example.com,Prefer not to say,Delhi,Delhi,2025-11-27,Gold
+1378,Customer 1378,customer1378@example.com,Prefer not to say,Mumbai,Maharashtra,2024-08-10,Standard
+1379,Customer 1379,customer1379@example.com,Prefer not to say,Pune,Maharashtra,2024-03-06,Gold
+1380,Customer 1380,customer1380@example.com,F,Chennai,Tamil Nadu,2022-08-09,Gold
+1381,Customer 1381,customer1381@example.com,M,Kolkata,West Bengal,2023-04-19,Standard
+1382,Customer 1382,customer1382@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-09-19,Standard
+1383,Customer 1383,customer1383@example.com,Prefer not to say,Bengaluru,Karnataka,2023-02-12,Platinum
+1384,Customer 1384,customer1384@example.com,F,Jaipur,Rajasthan,2025-12-30,Standard
+1385,Customer 1385,customer1385@example.com,M,Delhi,Delhi,2024-12-20,Gold
+1386,Customer 1386,customer1386@example.com,Prefer not to say,Ahmedabad,Gujarat,2024-03-16,Silver
+1387,Customer 1387,customer1387@example.com,Prefer not to say,Mumbai,Maharashtra,2023-12-12,Gold
+1388,Customer 1388,customer1388@example.com,M,Chennai,Tamil Nadu,2025-07-04,Silver
+1389,Customer 1389,customer1389@example.com,F,Jaipur,Rajasthan,2023-07-19,Gold
+1390,Customer 1390,customer1390@example.com,Prefer not to say,Kolkata,West Bengal,2022-03-02,Gold
+1391,Customer 1391,customer1391@example.com,M,Delhi,Delhi,2022-11-07,Platinum
+1392,Customer 1392,customer1392@example.com,Prefer not to say,Bengaluru,Karnataka,2022-06-29,Platinum
+1393,Customer 1393,customer1393@example.com,Prefer not to say,Jaipur,Rajasthan,2025-10-20,Silver
+1394,Customer 1394,customer1394@example.com,Prefer not to say,Kolkata,West Bengal,2023-05-08,Silver
+1395,Customer 1395,customer1395@example.com,Prefer not to say,Kolkata,West Bengal,2023-10-02,Gold
+1396,Customer 1396,customer1396@example.com,F,Ahmedabad,Gujarat,2025-01-15,Silver
+1397,Customer 1397,customer1397@example.com,Prefer not to say,Bengaluru,Karnataka,2025-04-04,Silver
+1398,Customer 1398,customer1398@example.com,Prefer not to say,Bengaluru,Karnataka,2023-09-25,Silver
+1399,Customer 1399,customer1399@example.com,Prefer not to say,Kolkata,West Bengal,2022-10-25,Silver
+1400,Customer 1400,customer1400@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-05-19,Standard
+1401,Customer 1401,customer1401@example.com,F,Bengaluru,Karnataka,2023-10-13,Standard
+1402,Customer 1402,customer1402@example.com,M,Chennai,Tamil Nadu,2024-04-27,Gold
+1403,Customer 1403,customer1403@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-07-28,Gold
+1404,Customer 1404,customer1404@example.com,F,Bengaluru,Karnataka,2023-01-20,Silver
+1405,Customer 1405,customer1405@example.com,Prefer not to say,Bengaluru,Karnataka,2022-02-23,Gold
+1406,Customer 1406,customer1406@example.com,Prefer not to say,Kochi,Kerala,2025-03-07,Silver
+1407,Customer 1407,customer1407@example.com,F,Kochi,Kerala,2023-04-21,Standard
+1408,Customer 1408,customer1408@example.com,Prefer not to say,Chennai,Tamil Nadu,2022-06-12,Platinum
+1409,Customer 1409,customer1409@example.com,Prefer not to say,Bengaluru,Karnataka,2024-10-25,Platinum
+1410,Customer 1410,customer1410@example.com,M,Chennai,Tamil Nadu,2023-01-12,Platinum
+1411,Customer 1411,customer1411@example.com,F,Ahmedabad,Gujarat,2022-10-09,Silver
+1412,Customer 1412,customer1412@example.com,M,Delhi,Delhi,2022-03-08,Standard
+1413,Customer 1413,customer1413@example.com,F,Hyderabad,Telangana,2024-04-25,Silver
+1414,Customer 1414,customer1414@example.com,F,Delhi,Delhi,2022-05-16,Platinum
+1415,Customer 1415,customer1415@example.com,Prefer not to say,Kochi,Kerala,2024-09-30,Gold
+1416,Customer 1416,customer1416@example.com,M,Ahmedabad,Gujarat,2023-05-21,Platinum
+1417,Customer 1417,customer1417@example.com,Prefer not to say,Mumbai,Maharashtra,2025-05-30,Platinum
+1418,Customer 1418,customer1418@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-03-18,Standard
+1419,Customer 1419,customer1419@example.com,M,Jaipur,Rajasthan,2022-08-12,Platinum
+1420,Customer 1420,customer1420@example.com,Prefer not to say,Mumbai,Maharashtra,2023-05-19,Platinum
+1421,Customer 1421,customer1421@example.com,M,Mumbai,Maharashtra,2025-02-16,Standard
+1422,Customer 1422,customer1422@example.com,M,Delhi,Delhi,2023-08-20,Platinum
+1423,Customer 1423,customer1423@example.com,M,Hyderabad,Telangana,2023-08-09,Silver
+1424,Customer 1424,customer1424@example.com,Prefer not to say,Kolkata,West Bengal,2023-08-26,Standard
+1425,Customer 1425,customer1425@example.com,M,Jaipur,Rajasthan,2022-10-19,Platinum
+1426,Customer 1426,customer1426@example.com,F,Pune,Maharashtra,2024-10-22,Silver
+1427,Customer 1427,customer1427@example.com,Prefer not to say,Kochi,Kerala,2025-11-26,Silver
+1428,Customer 1428,customer1428@example.com,M,Kolkata,West Bengal,2024-04-26,Platinum
+1429,Customer 1429,customer1429@example.com,M,Mumbai,Maharashtra,2023-01-02,Silver
+1430,Customer 1430,customer1430@example.com,M,Ahmedabad,Gujarat,2022-07-04,Gold
+1431,Customer 1431,customer1431@example.com,F,Bengaluru,Karnataka,2022-09-11,Standard
+1432,Customer 1432,customer1432@example.com,M,Ahmedabad,Gujarat,2025-07-22,Standard
+1433,Customer 1433,customer1433@example.com,M,Jaipur,Rajasthan,2025-12-19,Silver
+1434,Customer 1434,customer1434@example.com,M,Kolkata,West Bengal,2025-02-01,Standard
+1435,Customer 1435,customer1435@example.com,Prefer not to say,Bengaluru,Karnataka,2023-11-18,Silver
+1436,Customer 1436,customer1436@example.com,F,Bengaluru,Karnataka,2022-10-24,Standard
+1437,Customer 1437,customer1437@example.com,M,Kolkata,West Bengal,2023-09-23,Platinum
+1438,Customer 1438,customer1438@example.com,F,Hyderabad,Telangana,2025-07-06,Standard
+1439,Customer 1439,customer1439@example.com,F,Bengaluru,Karnataka,2023-02-20,Gold
+1440,Customer 1440,customer1440@example.com,M,Mumbai,Maharashtra,2024-07-28,Platinum
+1441,Customer 1441,customer1441@example.com,Prefer not to say,Jaipur,Rajasthan,2022-01-12,Platinum
+1442,Customer 1442,customer1442@example.com,Prefer not to say,Delhi,Delhi,2023-03-21,Platinum
+1443,Customer 1443,customer1443@example.com,M,Ahmedabad,Gujarat,2024-04-19,Standard
+1444,Customer 1444,customer1444@example.com,F,Kochi,Kerala,2025-05-14,Silver
+1445,Customer 1445,customer1445@example.com,Prefer not to say,Jaipur,Rajasthan,2023-07-24,Silver
+1446,Customer 1446,customer1446@example.com,F,Mumbai,Maharashtra,2023-01-14,Standard
+1447,Customer 1447,customer1447@example.com,F,Chennai,Tamil Nadu,2022-03-17,Standard
+1448,Customer 1448,customer1448@example.com,M,Kochi,Kerala,2025-05-20,Gold
+1449,Customer 1449,customer1449@example.com,F,Pune,Maharashtra,2022-04-11,Platinum
+1450,Customer 1450,customer1450@example.com,Prefer not to say,Bengaluru,Karnataka,2022-11-27,Gold
+1451,Customer 1451,customer1451@example.com,Prefer not to say,Kochi,Kerala,2025-09-15,Silver
+1452,Customer 1452,customer1452@example.com,M,Ahmedabad,Gujarat,2025-03-31,Standard
+1453,Customer 1453,customer1453@example.com,M,Pune,Maharashtra,2023-09-05,Gold
+1454,Customer 1454,customer1454@example.com,M,Kolkata,West Bengal,2022-05-19,Standard
+1455,Customer 1455,customer1455@example.com,F,Hyderabad,Telangana,2024-08-22,Standard
+1456,Customer 1456,customer1456@example.com,Prefer not to say,Hyderabad,Telangana,2023-11-06,Platinum
+1457,Customer 1457,customer1457@example.com,Prefer not to say,Jaipur,Rajasthan,2023-03-06,Silver
+1458,Customer 1458,customer1458@example.com,F,Kochi,Kerala,2022-04-30,Standard
+1459,Customer 1459,customer1459@example.com,Prefer not to say,Ahmedabad,Gujarat,2025-11-11,Gold
+1460,Customer 1460,customer1460@example.com,M,Kolkata,West Bengal,2025-05-31,Gold
+1461,Customer 1461,customer1461@example.com,Prefer not to say,Jaipur,Rajasthan,2025-03-23,Gold
+1462,Customer 1462,customer1462@example.com,Prefer not to say,Bengaluru,Karnataka,2025-06-12,Platinum
+1463,Customer 1463,customer1463@example.com,M,Jaipur,Rajasthan,2025-07-18,Platinum
+1464,Customer 1464,customer1464@example.com,F,Bengaluru,Karnataka,2025-06-02,Gold
+1465,Customer 1465,customer1465@example.com,F,Delhi,Delhi,2022-01-04,Standard
+1466,Customer 1466,customer1466@example.com,F,Ahmedabad,Gujarat,2025-07-04,Silver
+1467,Customer 1467,customer1467@example.com,M,Kochi,Kerala,2024-04-29,Standard
+1468,Customer 1468,customer1468@example.com,Prefer not to say,Chennai,Tamil Nadu,2023-12-18,Silver
+1469,Customer 1469,customer1469@example.com,F,Mumbai,Maharashtra,2025-08-04,Gold
+1470,Customer 1470,customer1470@example.com,M,Hyderabad,Telangana,2022-05-19,Gold
+1471,Customer 1471,customer1471@example.com,M,Jaipur,Rajasthan,2025-01-31,Standard
+1472,Customer 1472,customer1472@example.com,M,Pune,Maharashtra,2025-11-05,Gold
+1473,Customer 1473,customer1473@example.com,Prefer not to say,Kolkata,West Bengal,2025-03-11,Standard
+1474,Customer 1474,customer1474@example.com,M,Bengaluru,Karnataka,2023-02-02,Gold
+1475,Customer 1475,customer1475@example.com,F,Ahmedabad,Gujarat,2024-08-29,Silver
+1476,Customer 1476,customer1476@example.com,Prefer not to say,Ahmedabad,Gujarat,2022-11-15,Platinum
+1477,Customer 1477,customer1477@example.com,M,Jaipur,Rajasthan,2023-11-18,Platinum
+1478,Customer 1478,customer1478@example.com,M,Mumbai,Maharashtra,2024-12-03,Gold
+1479,Customer 1479,customer1479@example.com,F,Jaipur,Rajasthan,2025-01-02,Silver
+1480,Customer 1480,customer1480@example.com,M,Kochi,Kerala,2025-11-04,Gold
+1481,Customer 1481,customer1481@example.com,M,Pune,Maharashtra,2022-11-02,Standard
+1482,Customer 1482,customer1482@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-02-08,Silver
+1483,Customer 1483,customer1483@example.com,M,Kochi,Kerala,2025-05-25,Silver
+1484,Customer 1484,customer1484@example.com,M,Kochi,Kerala,2022-08-28,Gold
+1485,Customer 1485,customer1485@example.com,M,Mumbai,Maharashtra,2023-07-11,Standard
+1486,Customer 1486,customer1486@example.com,M,Ahmedabad,Gujarat,2023-05-02,Platinum
+1487,Customer 1487,customer1487@example.com,Prefer not to say,Hyderabad,Telangana,2023-03-19,Gold
+1488,Customer 1488,customer1488@example.com,M,Bengaluru,Karnataka,2022-08-18,Standard
+1489,Customer 1489,customer1489@example.com,M,Delhi,Delhi,2022-07-09,Standard
+1490,Customer 1490,customer1490@example.com,F,Ahmedabad,Gujarat,2024-10-21,Silver
+1491,Customer 1491,customer1491@example.com,Prefer not to say,Chennai,Tamil Nadu,2024-09-17,Gold
+1492,Customer 1492,customer1492@example.com,F,Chennai,Tamil Nadu,2022-10-21,Silver
+1493,Customer 1493,customer1493@example.com,M,Delhi,Delhi,2022-03-16,Platinum
+1494,Customer 1494,customer1494@example.com,F,Jaipur,Rajasthan,2022-08-26,Gold
+1495,Customer 1495,customer1495@example.com,Prefer not to say,Mumbai,Maharashtra,2025-11-08,Standard
+1496,Customer 1496,customer1496@example.com,F,Chennai,Tamil Nadu,2024-08-14,Standard
+1497,Customer 1497,customer1497@example.com,Prefer not to say,Jaipur,Rajasthan,2025-09-11,Gold
+1498,Customer 1498,customer1498@example.com,M,Mumbai,Maharashtra,2025-03-28,Silver
+1499,Customer 1499,customer1499@example.com,F,Chennai,Tamil Nadu,2023-02-15,Gold
+1500,Customer 1500,customer1500@example.com,M,Hyderabad,Telangana,2024-12-26,Platinum

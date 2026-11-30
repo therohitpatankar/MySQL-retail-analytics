@@ -1,0 +1,101 @@
+product_id,product_name,category_id,brand,unit_cost,list_price,product_status
+1,Northstar Product 001,1,Northstar,7.43,11.33,Active
+2,UrbanNest Product 002,2,UrbanNest,133.36,256.94,Active
+3,Everyday Co. Product 003,3,Everyday Co.,8.63,11.6,Active
+4,Aster Product 004,4,Aster,102.34,201.2,Discontinued
+5,Peakline Product 005,5,Peakline,82.51,126.09,Active
+6,UrbanNest Product 006,6,UrbanNest,126.57,201.28,Active
+7,Peakline Product 007,7,Peakline,172.43,273.58,Active
+8,Everyday Co. Product 008,8,Everyday Co.,20.12,42.2,Active
+9,Aster Product 009,1,Aster,132.16,236.07,Discontinued
+10,Northstar Product 010,2,Northstar,100.71,209.42,Active
+11,Peakline Product 011,3,Peakline,127.71,165.49,Active
+12,Purely Product 012,4,Purely,177.38,373.44,Active
+13,Everyday Co. Product 013,5,Everyday Co.,52.2,98.43,Active
+14,UrbanNest Product 014,6,UrbanNest,68.52,100.01,Active
+15,Northstar Product 015,7,Northstar,110.82,157.49,Active
+16,UrbanNest Product 016,8,UrbanNest,84.82,128.92,Active
+17,BrightPath Product 017,1,BrightPath,152.18,308.32,Active
+18,Aster Product 018,2,Aster,145.49,240.23,Active
+19,Peakline Product 019,3,Peakline,164.63,299.16,Active
+20,Peakline Product 020,4,Peakline,119.01,195.85,Discontinued
+21,UrbanNest Product 021,5,UrbanNest,49.88,74.65,Active
+22,Everyday Co. Product 022,6,Everyday Co.,161.91,267.05,Active
+23,UrbanNest Product 023,7,UrbanNest,93.19,124.96,Active
+24,Northstar Product 024,8,Northstar,30.05,42.37,Discontinued
+25,Northstar Product 025,1,Northstar,71.1,131.24,Discontinued
+26,Purely Product 026,2,Purely,174.88,369.13,Active
+27,Northstar Product 027,3,Northstar,123.66,220.98,Active
+28,BrightPath Product 028,4,BrightPath,22.74,38.31,Discontinued
+29,Aster Product 029,5,Aster,171.83,365.29,Active
+30,UrbanNest Product 030,6,UrbanNest,92.86,125.96,Active
+31,Peakline Product 031,7,Peakline,30.05,60.48,Active
+32,BrightPath Product 032,8,BrightPath,89.48,121.86,Active
+33,Purely Product 033,1,Purely,45.38,67.66,Active
+34,Northstar Product 034,2,Northstar,132.55,273.85,Active
+35,UrbanNest Product 035,3,UrbanNest,119.78,263.14,Active
+36,Purely Product 036,4,Purely,96.4,178.98,Active
+37,Peakline Product 037,5,Peakline,129.19,213.03,Active
+38,Nova Product 038,6,Nova,162.23,276.03,Active
+39,Peakline Product 039,7,Peakline,14.33,18.21,Active
+40,Peakline Product 040,8,Peakline,4.27,8.36,Active
+41,Peakline Product 041,1,Peakline,14.93,19.13,Active
+42,Northstar Product 042,2,Northstar,94.01,143.69,Discontinued
+43,Peakline Product 043,3,Peakline,98.44,194.26,Discontinued
+44,Peakline Product 044,4,Peakline,141.88,291.92,Active
+45,Northstar Product 045,5,Northstar,20.16,33.89,Discontinued
+46,Everyday Co. Product 046,6,Everyday Co.,85.66,169.53,Active
+47,Aster Product 047,7,Aster,74.26,118.02,Active
+48,Peakline Product 048,8,Peakline,36.91,65.93,Active
+49,Everyday Co. Product 049,1,Everyday Co.,35.48,60.76,Active
+50,Nova Product 050,2,Nova,146.02,307.51,Active
+51,Aster Product 051,3,Aster,118.43,212.06,Active
+52,Northstar Product 052,4,Northstar,166.97,350.42,Active
+53,Everyday Co. Product 053,5,Everyday Co.,88.96,130.21,Discontinued
+54,Aster Product 054,6,Aster,32.14,40.24,Discontinued
+55,Purely Product 055,7,Purely,166.99,339.85,Active
+56,Everyday Co. Product 056,8,Everyday Co.,126.3,250.14,Discontinued
+57,UrbanNest Product 057,1,UrbanNest,36.61,53.73,Active
+58,Aster Product 058,2,Aster,135.39,176.98,Discontinued
+59,UrbanNest Product 059,3,UrbanNest,13.07,22.97,Active
+60,Northstar Product 060,4,Northstar,108.32,208.54,Active
+61,Everyday Co. Product 061,5,Everyday Co.,24.22,51.84,Active
+62,Aster Product 062,6,Aster,112.63,188.0,Active
+63,Purely Product 063,7,Purely,39.15,76.98,Active
+64,Purely Product 064,8,Purely,73.05,140.38,Active
+65,Nova Product 065,1,Nova,58.96,118.03,Active
+66,Aster Product 066,2,Aster,84.12,189.14,Active
+67,Northstar Product 067,3,Northstar,98.16,172.36,Active
+68,BrightPath Product 068,4,BrightPath,158.91,338.36,Active
+69,Purely Product 069,5,Purely,30.92,64.43,Active
+70,Aster Product 070,6,Aster,121.21,218.74,Active
+71,UrbanNest Product 071,7,UrbanNest,49.81,106.58,Active
+72,Purely Product 072,8,Purely,52.87,77.22,Active
+73,Peakline Product 073,1,Peakline,124.69,262.21,Discontinued
+74,Purely Product 074,2,Purely,163.24,342.17,Active
+75,Everyday Co. Product 075,3,Everyday Co.,149.79,193.84,Active
+76,UrbanNest Product 076,4,UrbanNest,115.77,175.04,Discontinued
+77,Everyday Co. Product 077,5,Everyday Co.,102.28,139.29,Active
+78,Aster Product 078,6,Aster,150.72,276.2,Active
+79,Everyday Co. Product 079,7,Everyday Co.,25.56,39.83,Active
+80,BrightPath Product 080,8,BrightPath,40.18,60.25,Active
+81,BrightPath Product 081,1,BrightPath,141.08,301.08,Discontinued
+82,UrbanNest Product 082,2,UrbanNest,166.86,248.08,Active
+83,UrbanNest Product 083,3,UrbanNest,159.01,202.7,Active
+84,Everyday Co. Product 084,4,Everyday Co.,145.0,306.54,Active
+85,Purely Product 085,5,Purely,31.18,60.84,Discontinued
+86,Aster Product 086,6,Aster,154.97,228.18,Discontinued
+87,BrightPath Product 087,7,BrightPath,57.02,116.63,Active
+88,Peakline Product 088,8,Peakline,7.19,10.38,Active
+89,Purely Product 089,1,Purely,155.99,345.81,Active
+90,BrightPath Product 090,2,BrightPath,116.54,192.25,Active
+91,Aster Product 091,3,Aster,23.42,52.0,Active
+92,Purely Product 092,4,Purely,9.77,18.04,Active
+93,BrightPath Product 093,5,BrightPath,80.24,179.28,Active
+94,Everyday Co. Product 094,6,Everyday Co.,162.21,233.6,Active
+95,Everyday Co. Product 095,7,Everyday Co.,3.3,7.18,Active
+96,BrightPath Product 096,8,BrightPath,79.34,174.46,Active
+97,BrightPath Product 097,1,BrightPath,120.42,165.53,Active
+98,Purely Product 098,2,Purely,121.04,190.78,Active
+99,UrbanNest Product 099,3,UrbanNest,36.96,70.78,Discontinued
+100,UrbanNest Product 100,4,UrbanNest,111.95,173.63,Active
